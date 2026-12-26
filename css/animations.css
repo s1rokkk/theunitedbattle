@@ -1,0 +1,238 @@
+/* ============================================
+   METALLIC SHIMMER EFFECTS (Bronze / Silver / Gold)
+   ============================================ */
+.card--bronze::after,
+.card--silver::after,
+.card--gold::after,
+.pack-card__visual--bronze::after,
+.pack-card__visual--silver::after,
+.pack-card__visual--gold::after {
+  content: "";
+  position: absolute;
+  inset: -45%;
+  pointer-events: none;
+  z-index: 1;
+  transform: translateX(-120%) rotate(22deg);
+}
+
+/* Bronze iridescent sweep */
+.card--bronze::after,
+.pack-card__visual--bronze::after {
+  background: linear-gradient(
+    90deg,
+    transparent 20%,
+    rgba(255, 214, 170, 0.15) 40%,
+    rgba(255, 236, 210, 0.52) 50%,
+    rgba(255, 198, 145, 0.18) 60%,
+    transparent 80%
+  );
+  animation: shimmerSweep 4.2s ease-in-out infinite;
+}
+
+/* Silver holographic foil sweep */
+.card--silver::after,
+.pack-card__visual--silver::after {
+  background: linear-gradient(
+    90deg,
+    transparent 18%,
+    rgba(224, 242, 254, 0.25) 38%,
+    rgba(255, 255, 255, 0.72) 50%,
+    rgba(199, 210, 254, 0.3) 62%,
+    transparent 82%
+  );
+  animation: shimmerSweep 3.4s ease-in-out infinite;
+}
+
+/* Gold royal prismatic shimmer + pulse */
+.card--gold::after,
+.pack-card__visual--gold::after {
+  background: linear-gradient(
+    90deg,
+    transparent 14%,
+    rgba(254, 240, 138, 0.32) 34%,
+    rgba(255, 255, 255, 0.88) 50%,
+    rgba(251, 191, 36, 0.42) 66%,
+    transparent 86%
+  );
+  animation: shimmerSweep 2.6s ease-in-out infinite;
+}
+
+.card--gold::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(circle at 25% 18%, rgba(255, 255, 255, 0.36), transparent 46%),
+              radial-gradient(circle at 80% 82%, rgba(254, 240, 138, 0.28), transparent 48%);
+  animation: goldGlowPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes shimmerSweep {
+  0%   { transform: translateX(-130%) rotate(22deg); }
+  48%  { transform: translateX(130%) rotate(22deg); }
+  100% { transform: translateX(130%) rotate(22deg); }
+}
+
+@keyframes goldGlowPulse {
+  0%   { opacity: 0.55; }
+  100% { opacity: 1; }
+}
+
+/* Card pop-in on pack reveal */
+.card-reveal-anim {
+  animation: cardRevealPop 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes cardRevealPop {
+  0%   { opacity: 0; transform: translateY(28px) scale(0.84) rotateY(32deg); }
+  100% { opacity: 1; transform: translateY(0) scale(1) rotateY(0); }
+}
+
+/* ============================================
+   SPECIAL GOLD CARD WALKOUT ANIMATION
+   ============================================ */
+.walkout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: radial-gradient(circle at center, rgba(45, 28, 3, 0.94) 0%, rgba(7, 8, 16, 0.98) 72%);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  animation: walkoutFadeIn 0.35s ease-out both;
+}
+
+.walkout-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.walkout-rays {
+  position: absolute;
+  width: 140vmax;
+  height: 140vmax;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(250, 204, 21, 0.16) 0deg 10deg,
+    transparent 10deg 24deg
+  );
+  animation: raysSpin 16s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.walkout-shockwave {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 4px solid rgba(254, 240, 138, 0.85);
+  box-shadow: 0 0 60px rgba(250, 204, 21, 0.9);
+  animation: shockwaveExpand 1.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.walkout-stage {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.walkout-teaser {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: teaserEntrance 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.walkout-tag {
+  font-family: 'Oswald', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.25em;
+  color: #fef08a;
+  text-shadow: 0 0 20px rgba(250, 204, 21, 0.85);
+}
+.walkout-teaser__flag {
+  width: 128px;
+  height: 86px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid #fef08a;
+  box-shadow: 0 0 40px rgba(250, 204, 21, 0.75);
+}
+.walkout-teaser__flag img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.walkout-teaser__meta {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fde68a;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.walkout-teaser__ovr {
+  font-family: 'Oswald', sans-serif;
+  font-size: 76px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 36px rgba(250, 204, 21, 0.95);
+}
+
+.walkout-card-holder {
+  width: min(290px, 78vw);
+  animation: goldCardFlipIn 0.72s cubic-bezier(0.18, 0.89, 0.32, 1.2) both;
+}
+.walkout-card-holder .song-card {
+  box-shadow:
+    0 24px 70px rgba(250, 204, 21, 0.65),
+    0 0 45px rgba(254, 240, 138, 0.7);
+}
+.walkout-close {
+  animation: walkoutFadeIn 0.4s ease both;
+}
+
+@keyframes walkoutFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes raysSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes shockwaveExpand {
+  0%   { transform: scale(0.2); opacity: 1; }
+  100% { transform: scale(5.5); opacity: 0; }
+}
+@keyframes teaserEntrance {
+  0%   { opacity: 0; transform: scale(0.75); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes goldCardFlipIn {
+  0%   { opacity: 0; transform: perspective(900px) rotateY(160deg) scale(0.55); }
+  65%  { opacity: 1; transform: perspective(900px) rotateY(-8deg) scale(1.06); }
+  100% { opacity: 1; transform: perspective(900px) rotateY(0deg) scale(1); }
+}
+
+/* Respect accessibility & low-power devices */
+@media (prefers-reduced-motion: reduce) {
+  .card--bronze::after,
+  .card--silver::after,
+  .card--gold::after,
+  .card--gold::before,
+  .walkout-rays {
+    animation: none !important;
+  }
+}

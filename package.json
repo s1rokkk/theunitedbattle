@@ -1,0 +1,11 @@
+{
+  "name": "united-battle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Карточная музыкальная игра по мотивам eurobattle.org с участниками 1–9 сезонов The United Song Contest",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "start": "npx --yes serve . -l 5173"
+  }
+}

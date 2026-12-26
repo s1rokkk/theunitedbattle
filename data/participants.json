@@ -1,0 +1,4746 @@
+{
+  "seasons": {
+    "1": "Bern",
+    "2": "Vilnius",
+    "3": "Tiraspol",
+    "4": "Rīga",
+    "5": "Helsinki",
+    "6": "Yekaterinburg",
+    "7": "Cologne",
+    "8": "Vilnius",
+    "9": "Nice"
+  },
+  "cards": [
+    {
+      "id": "s1_hr_001",
+      "season": 1,
+      "city": "Bern",
+      "place": 1,
+      "points": 46,
+      "country": "Croatia",
+      "countryRu": "Хорватия",
+      "iso": "hr",
+      "artist": "LELEK",
+      "song": "The Soul of my Soul",
+      "ovr": 95,
+      "stats": {
+        "melody": 96,
+        "lyrics": 95,
+        "instrumental": 93
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s1_lt_002",
+      "season": 1,
+      "city": "Bern",
+      "place": 1,
+      "points": 46,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Nevidonas feat. MDL",
+      "song": "Dalbajobas",
+      "ovr": 95,
+      "stats": {
+        "melody": 94,
+        "lyrics": 95,
+        "instrumental": 97
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s1_me_003",
+      "season": 1,
+      "city": "Bern",
+      "place": 3,
+      "points": 41,
+      "country": "Montenegro",
+      "countryRu": "Черногория",
+      "iso": "me",
+      "artist": "NeonoeN",
+      "song": "Clickbait",
+      "ovr": 91,
+      "stats": {
+        "melody": 94,
+        "lyrics": 89,
+        "instrumental": 89
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s1_lu_004",
+      "season": 1,
+      "city": "Bern",
+      "place": 4,
+      "points": 39,
+      "country": "Luxembourg",
+      "countryRu": "Люксембург",
+      "iso": "lu",
+      "artist": "Zero Point Five",
+      "song": "Ride",
+      "ovr": 83,
+      "stats": {
+        "melody": 86,
+        "lyrics": 84,
+        "instrumental": 79
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s1_li_005",
+      "season": 1,
+      "city": "Bern",
+      "place": 5,
+      "points": 35,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Nemo",
+      "song": "Eurostar",
+      "ovr": 81,
+      "stats": {
+        "melody": 86,
+        "lyrics": 79,
+        "instrumental": 79
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s1_lv_006",
+      "season": 1,
+      "city": "Bern",
+      "place": 6,
+      "points": 34,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "BERMUDU DIVSTŪRIS feat DJ Guano",
+      "song": "FLAMINGO",
+      "ovr": 80,
+      "stats": {
+        "melody": 78,
+        "lyrics": 85,
+        "instrumental": 78
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s1_fr_007",
+      "season": 1,
+      "city": "Bern",
+      "place": 7,
+      "points": 32,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "Gojira",
+      "song": "Mea Culpa",
+      "ovr": 78,
+      "stats": {
+        "melody": 77,
+        "lyrics": 75,
+        "instrumental": 81
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s1_rs_008",
+      "season": 1,
+      "city": "Bern",
+      "place": 8,
+      "points": 28,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "Lensy",
+      "song": "Hvala ti",
+      "ovr": 76,
+      "stats": {
+        "melody": 77,
+        "lyrics": 72,
+        "instrumental": 79
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s1_md_009",
+      "season": 1,
+      "city": "Bern",
+      "place": 9,
+      "points": 22,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Misha Miller x Alex Velea",
+      "song": "BAM BAM",
+      "ovr": 72,
+      "stats": {
+        "melody": 75,
+        "lyrics": 73,
+        "instrumental": 67
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s1_fi_010",
+      "season": 1,
+      "city": "Bern",
+      "place": 10,
+      "points": 20,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "Tupe.",
+      "song": "Erityisen hyvä",
+      "ovr": 71,
+      "stats": {
+        "melody": 71,
+        "lyrics": 68,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s1_at_011",
+      "season": 1,
+      "city": "Bern",
+      "place": 11,
+      "points": 5,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "Lorde",
+      "song": "what was that",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 66,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_rs_012",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 1,
+      "points": 43,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "DESINGERICA",
+      "song": "CCHAP CCHAP",
+      "ovr": 95,
+      "stats": {
+        "melody": 99,
+        "lyrics": 94,
+        "instrumental": 93
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s2_li_013",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 2,
+      "points": 28,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Dima - Mathea",
+      "song": "DU BIST",
+      "ovr": 91,
+      "stats": {
+        "melody": 90,
+        "lyrics": 91,
+        "instrumental": 91
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s2_ua_014",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 3,
+      "points": 23,
+      "country": "Ukraine",
+      "countryRu": "Украина",
+      "iso": "ua",
+      "artist": "KHAYAT",
+      "song": "Honor",
+      "ovr": 90,
+      "stats": {
+        "melody": 92,
+        "lyrics": 91,
+        "instrumental": 87
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s2_fr_015",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 4,
+      "points": 22,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "LANDMVRKS",
+      "song": "Creature",
+      "ovr": 79,
+      "stats": {
+        "melody": 76,
+        "lyrics": 81,
+        "instrumental": 80
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s2_fi_016",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 5,
+      "points": 21,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "Alma Alanko",
+      "song": "Ainakaan sä et",
+      "ovr": 78,
+      "stats": {
+        "melody": 81,
+        "lyrics": 77,
+        "instrumental": 75
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s2_es_017",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 6,
+      "points": 20,
+      "country": "Spain",
+      "countryRu": "Испания",
+      "iso": "es",
+      "artist": "Lachispa",
+      "song": "Hartita de Llorar",
+      "ovr": 76,
+      "stats": {
+        "melody": 79,
+        "lyrics": 75,
+        "instrumental": 74
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s2_md_018",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 7,
+      "points": 16,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Irina Rimes",
+      "song": "Să nu uiți cât te-am iubit",
+      "ovr": 74,
+      "stats": {
+        "melody": 78,
+        "lyrics": 71,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s2_it_019",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 8,
+      "points": 13,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "Annalisa & Tananai",
+      "song": "STORIE BREVI",
+      "ovr": 72,
+      "stats": {
+        "melody": 74,
+        "lyrics": 71,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s2_lu_020",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 8,
+      "points": 13,
+      "country": "Luxembourg",
+      "countryRu": "Люксембург",
+      "iso": "lu",
+      "artist": "Rafa Ela",
+      "song": "No Thank You",
+      "ovr": 72,
+      "stats": {
+        "melody": 73,
+        "lyrics": 74,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s2_lt_021",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 10,
+      "points": 12,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Black Biceps feat. Amoralu",
+      "song": "IMPLANTAI",
+      "ovr": 71,
+      "stats": {
+        "melody": 70,
+        "lyrics": 72,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s2_de_022",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 11,
+      "points": 8,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "RIAN",
+      "song": "Locker aus der Hüfte",
+      "ovr": 68,
+      "stats": {
+        "melody": 68,
+        "lyrics": 69,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_ad_023",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 12,
+      "points": 7,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Alvaro Soler",
+      "song": "Te Imaginaba",
+      "ovr": 67,
+      "stats": {
+        "melody": 66,
+        "lyrics": 65,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_lv_024",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 13,
+      "points": 5,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "0029",
+      "song": "LT DRILL 2",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 63,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_me_025",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 14,
+      "points": 1,
+      "country": "Montenegro",
+      "countryRu": "Черногория",
+      "iso": "me",
+      "artist": "Sergej Pajić x Kris",
+      "song": "Bay Bay",
+      "ovr": 64,
+      "stats": {
+        "melody": 63,
+        "lyrics": 64,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_kz_026",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 15,
+      "points": 0,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "DANELIYA",
+      "song": "bye bye baby",
+      "ovr": 68,
+      "stats": {
+        "melody": 65,
+        "lyrics": 68,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s2_ru_027",
+      "season": 2,
+      "city": "Vilnius",
+      "place": 15,
+      "points": 0,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "Anna Asti",
+      "song": "Преданный бывший",
+      "ovr": 60,
+      "stats": {
+        "melody": 58,
+        "lyrics": 61,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_md_028",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 1,
+      "points": 33,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Sunstroke Project",
+      "song": "Fireshow",
+      "ovr": 94,
+      "stats": {
+        "melody": 92,
+        "lyrics": 91,
+        "instrumental": 99
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s3_ru_029",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 2,
+      "points": 28,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "Евгений Сергеевич",
+      "song": "Депутат",
+      "ovr": 91,
+      "stats": {
+        "melody": 88,
+        "lyrics": 92,
+        "instrumental": 92
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s3_rs_030",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 3,
+      "points": 27,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "Kristina Kovac",
+      "song": "The Devil Made Me Do It",
+      "ovr": 91,
+      "stats": {
+        "melody": 86,
+        "lyrics": 93,
+        "instrumental": 93
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s3_lv_031",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 4,
+      "points": 26,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "The Ludvig",
+      "song": "Līgo",
+      "ovr": 84,
+      "stats": {
+        "melody": 81,
+        "lyrics": 82,
+        "instrumental": 90
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s3_be_032",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 5,
+      "points": 25,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "Mentissa",
+      "song": "Désolée",
+      "ovr": 83,
+      "stats": {
+        "melody": 81,
+        "lyrics": 82,
+        "instrumental": 86
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s3_kz_033",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 5,
+      "points": 25,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "DANELIYA",
+      "song": "its only pain",
+      "ovr": 83,
+      "stats": {
+        "melody": 86,
+        "lyrics": 79,
+        "instrumental": 85
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s3_ad_034",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 7,
+      "points": 22,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Lola Indigo",
+      "song": "MOJA1TA",
+      "ovr": 80,
+      "stats": {
+        "melody": 81,
+        "lyrics": 83,
+        "instrumental": 77
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s3_de_035",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 8,
+      "points": 14,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "Florentina",
+      "song": "küss mich",
+      "ovr": 75,
+      "stats": {
+        "melody": 75,
+        "lyrics": 70,
+        "instrumental": 79
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s3_it_036",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 8,
+      "points": 14,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "Tony Effe, Gaia",
+      "song": "SESSO E SAMBA!",
+      "ovr": 75,
+      "stats": {
+        "melody": 73,
+        "lyrics": 77,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s3_lt_037",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 10,
+      "points": 12,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Igoris Jarmolenka",
+      "song": "Mylet Jos Nenustosiu",
+      "ovr": 73,
+      "stats": {
+        "melody": 73,
+        "lyrics": 70,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s3_pl_038",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 11,
+      "points": 5,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "Valentinna",
+      "song": "Panika",
+      "ovr": 69,
+      "stats": {
+        "melody": 68,
+        "lyrics": 69,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_fr_039",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 12,
+      "points": 1,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "Architects",
+      "song": "Blackhole",
+      "ovr": 66,
+      "stats": {
+        "melody": 68,
+        "lyrics": 67,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_at_040",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "Lorde",
+      "song": "Hammer",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 62,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_az_041",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Azerbaijan",
+      "countryRu": "Азербайджан",
+      "iso": "az",
+      "artist": "Sabina Beyli",
+      "song": "Crave The Burn",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 68,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_ee_042",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "Silvester Belt",
+      "song": "Tyliai Tyliai",
+      "ovr": 65,
+      "stats": {
+        "melody": 67,
+        "lyrics": 66,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_fi_043",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "OLGA!",
+      "song": "Iskelmää",
+      "ovr": 63,
+      "stats": {
+        "melody": 64,
+        "lyrics": 64,
+        "instrumental": 62
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_gr_044",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Greece",
+      "countryRu": "Греция",
+      "iso": "gr",
+      "artist": "Andromache",
+      "song": "Kale... Poios Einai Autos?",
+      "ovr": 67,
+      "stats": {
+        "melody": 65,
+        "lyrics": 72,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_li_045",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "AD INFINITUM",
+      "song": "Aftermath",
+      "ovr": 61,
+      "stats": {
+        "melody": 61,
+        "lyrics": 64,
+        "instrumental": 57
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s3_si_046",
+      "season": 3,
+      "city": "Tiraspol",
+      "place": 13,
+      "points": 0,
+      "country": "Slovenia",
+      "countryRu": "Словения",
+      "iso": "si",
+      "artist": "Gliste",
+      "song": "Stanka",
+      "ovr": 68,
+      "stats": {
+        "melody": 68,
+        "lyrics": 66,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_rs_047",
+      "season": 4,
+      "city": "Rīga",
+      "place": 1,
+      "points": 20,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "SAJSI MC",
+      "song": "Fux Deluxe",
+      "ovr": 95,
+      "stats": {
+        "melody": 95,
+        "lyrics": 93,
+        "instrumental": 96
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s4_lt_048",
+      "season": 4,
+      "city": "Rīga",
+      "place": 2,
+      "points": 14,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Black Spikes",
+      "song": "Imperatorė",
+      "ovr": 91,
+      "stats": {
+        "melody": 90,
+        "lyrics": 89,
+        "instrumental": 94
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s4_it_049",
+      "season": 4,
+      "city": "Rīga",
+      "place": 3,
+      "points": 12,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "Annalisa",
+      "song": "Maschio",
+      "ovr": 91,
+      "stats": {
+        "melody": 91,
+        "lyrics": 87,
+        "instrumental": 96
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s4_ch_050",
+      "season": 4,
+      "city": "Rīga",
+      "place": 3,
+      "points": 12,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "TEYA",
+      "song": "Talk That Talk",
+      "ovr": 91,
+      "stats": {
+        "melody": 87,
+        "lyrics": 94,
+        "instrumental": 92
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s4_us_051",
+      "season": 4,
+      "city": "Rīga",
+      "place": 3,
+      "points": 12,
+      "country": "USA",
+      "countryRu": "США",
+      "iso": "us",
+      "artist": "Em Beihold",
+      "song": "Brutus",
+      "ovr": 91,
+      "stats": {
+        "melody": 93,
+        "lyrics": 92,
+        "instrumental": 89
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s4_lv_052",
+      "season": 4,
+      "city": "Rīga",
+      "place": 6,
+      "points": 8,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "The Roop",
+      "song": "Simple Joy",
+      "ovr": 76,
+      "stats": {
+        "melody": 76,
+        "lyrics": 77,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_by_053",
+      "season": 4,
+      "city": "Rīga",
+      "place": 7,
+      "points": 6,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "Маша Мирова",
+      "song": "Кай",
+      "ovr": 74,
+      "stats": {
+        "melody": 70,
+        "lyrics": 76,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_ru_054",
+      "season": 4,
+      "city": "Rīga",
+      "place": 7,
+      "points": 6,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "Daniela",
+      "song": "Минус дистанция",
+      "ovr": 74,
+      "stats": {
+        "melody": 72,
+        "lyrics": 72,
+        "instrumental": 77
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_ad_055",
+      "season": 4,
+      "city": "Rīga",
+      "place": 9,
+      "points": 5,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Lola Indigo, Manuel Turizo",
+      "song": "1000COSAS",
+      "ovr": 72,
+      "stats": {
+        "melody": 70,
+        "lyrics": 76,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_fi_056",
+      "season": 4,
+      "city": "Rīga",
+      "place": 9,
+      "points": 5,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "JVG",
+      "song": "Rallikansa",
+      "ovr": 72,
+      "stats": {
+        "melody": 74,
+        "lyrics": 69,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_kz_057",
+      "season": 4,
+      "city": "Rīga",
+      "place": 9,
+      "points": 5,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "DANELIYA",
+      "song": "Paradise",
+      "ovr": 72,
+      "stats": {
+        "melody": 68,
+        "lyrics": 76,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_ee_058",
+      "season": 4,
+      "city": "Rīga",
+      "place": 12,
+      "points": 4,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "Kyla Vejas!",
+      "song": "Tik Sustok",
+      "ovr": 70,
+      "stats": {
+        "melody": 74,
+        "lyrics": 68,
+        "instrumental": 68
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_fr_059",
+      "season": 4,
+      "city": "Rīga",
+      "place": 12,
+      "points": 4,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "ten56.",
+      "song": "Snapped Neck",
+      "ovr": 70,
+      "stats": {
+        "melody": 68,
+        "lyrics": 68,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s4_de_060",
+      "season": 4,
+      "city": "Rīga",
+      "place": 14,
+      "points": 3,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "RIAN",
+      "song": "Hausparty",
+      "ovr": 68,
+      "stats": {
+        "melody": 64,
+        "lyrics": 69,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_at_061",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "Lorde",
+      "song": "Shapeshifter",
+      "ovr": 66,
+      "stats": {
+        "melody": 59,
+        "lyrics": 69,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_be_062",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "Pommelien Thijs",
+      "song": "Atlas",
+      "ovr": 63,
+      "stats": {
+        "melody": 62,
+        "lyrics": 65,
+        "instrumental": 61
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_ca_063",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "The Strumbellas",
+      "song": "Hard Lines",
+      "ovr": 65,
+      "stats": {
+        "melody": 66,
+        "lyrics": 62,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_cz_064",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Czechia",
+      "countryRu": "Чехия",
+      "iso": "cz",
+      "artist": "We Are Domi",
+      "song": "If I'm Honest",
+      "ovr": 67,
+      "stats": {
+        "melody": 65,
+        "lyrics": 70,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_il_065",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Israel",
+      "countryRu": "Израиль",
+      "iso": "il",
+      "artist": "Eden Golan",
+      "song": "You & I",
+      "ovr": 65,
+      "stats": {
+        "melody": 68,
+        "lyrics": 63,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_md_066",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Magnat & Feocist",
+      "song": "Gurița Dulce",
+      "ovr": 67,
+      "stats": {
+        "melody": 62,
+        "lyrics": 71,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_pl_067",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "sanah",
+      "song": "było, minęło",
+      "ovr": 63,
+      "stats": {
+        "melody": 67,
+        "lyrics": 61,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_si_068",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Slovenia",
+      "countryRu": "Словения",
+      "iso": "si",
+      "artist": "Parvani Violet",
+      "song": "Orfej",
+      "ovr": 67,
+      "stats": {
+        "melody": 67,
+        "lyrics": 64,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s4_se_069",
+      "season": 4,
+      "city": "Rīga",
+      "place": 15,
+      "points": 0,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "Klara Keller",
+      "song": "Ung Igen",
+      "ovr": 68,
+      "stats": {
+        "melody": 70,
+        "lyrics": 70,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_li_070",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 1,
+      "points": 40,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Felicia Lu",
+      "song": "Hot Rain In Summer",
+      "ovr": 95,
+      "stats": {
+        "melody": 95,
+        "lyrics": 92,
+        "instrumental": 97
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s5_lv_071",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 2,
+      "points": 31,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "Edvards Strazdiņš",
+      "song": "Uz Tukumu pēc smukuma",
+      "ovr": 91,
+      "stats": {
+        "melody": 93,
+        "lyrics": 90,
+        "instrumental": 91
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s5_ad_072",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 3,
+      "points": 25,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "GIMS",
+      "song": "Ninao",
+      "ovr": 91,
+      "stats": {
+        "melody": 87,
+        "lyrics": 97,
+        "instrumental": 90
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s5_rs_073",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 4,
+      "points": 24,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "Nikolija",
+      "song": "Siguran U Zlo",
+      "ovr": 81,
+      "stats": {
+        "melody": 87,
+        "lyrics": 78,
+        "instrumental": 79
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s5_be_074",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 5,
+      "points": 21,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "Lynda",
+      "song": "Passe ton chemin",
+      "ovr": 79,
+      "stats": {
+        "melody": 76,
+        "lyrics": 77,
+        "instrumental": 84
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s5_kz_075",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 6,
+      "points": 20,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "Трио NOMAD",
+      "song": "Жалгыз Сага",
+      "ovr": 79,
+      "stats": {
+        "melody": 75,
+        "lyrics": 77,
+        "instrumental": 84
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s5_fi_076",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 7,
+      "points": 17,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "Goldielocks",
+      "song": "Made Of",
+      "ovr": 77,
+      "stats": {
+        "melody": 77,
+        "lyrics": 80,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_ua_077",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 7,
+      "points": 17,
+      "country": "Ukraine",
+      "countryRu": "Украина",
+      "iso": "ua",
+      "artist": "ENLEO",
+      "song": "Supernova",
+      "ovr": 77,
+      "stats": {
+        "melody": 78,
+        "lyrics": 76,
+        "instrumental": 77
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_pl_078",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 9,
+      "points": 13,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "Modelki",
+      "song": "Chyba że z Tobą",
+      "ovr": 75,
+      "stats": {
+        "melody": 78,
+        "lyrics": 77,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_ru_079",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 10,
+      "points": 12,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "Rushana",
+      "song": "К окраинам",
+      "ovr": 74,
+      "stats": {
+        "melody": 71,
+        "lyrics": 77,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_lu_080",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 11,
+      "points": 10,
+      "country": "Luxembourg",
+      "countryRu": "Люксембург",
+      "iso": "lu",
+      "artist": "Electric Callboy",
+      "song": "Elevator Operator",
+      "ovr": 73,
+      "stats": {
+        "melody": 74,
+        "lyrics": 72,
+        "instrumental": 74
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_si_081",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 12,
+      "points": 9,
+      "country": "Slovenia",
+      "countryRu": "Словения",
+      "iso": "si",
+      "artist": "Kiki",
+      "song": "Luna",
+      "ovr": 72,
+      "stats": {
+        "melody": 75,
+        "lyrics": 71,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_by_082",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 13,
+      "points": 8,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "IOWA",
+      "song": "Снег идёт",
+      "ovr": 71,
+      "stats": {
+        "melody": 66,
+        "lyrics": 75,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_lt_083",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 14,
+      "points": 7,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "DEFEKTAS",
+      "song": "Iškrova",
+      "ovr": 71,
+      "stats": {
+        "melody": 72,
+        "lyrics": 70,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_br_084",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 15,
+      "points": 6,
+      "country": "Brazil",
+      "countryRu": "Бразилия",
+      "iso": "br",
+      "artist": "Alexia Evellyn",
+      "song": "Savage Daughters",
+      "ovr": 70,
+      "stats": {
+        "melody": 73,
+        "lyrics": 68,
+        "instrumental": 68
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_ge_085",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 15,
+      "points": 6,
+      "country": "Georgia",
+      "countryRu": "Грузия",
+      "iso": "ge",
+      "artist": "Валерий Меладзе",
+      "song": "Игры",
+      "ovr": 70,
+      "stats": {
+        "melody": 70,
+        "lyrics": 68,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_gb_086",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 15,
+      "points": 6,
+      "country": "UK",
+      "countryRu": "Великобритания",
+      "iso": "gb",
+      "artist": "Sinead Harnett",
+      "song": "Thinking Less",
+      "ovr": 70,
+      "stats": {
+        "melody": 74,
+        "lyrics": 66,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s5_ca_087",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 18,
+      "points": 5,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "The Score",
+      "song": "Fighting For",
+      "ovr": 69,
+      "stats": {
+        "melody": 66,
+        "lyrics": 73,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_fr_088",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 19,
+      "points": 4,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "LANDMVRKS",
+      "song": "Sulfur",
+      "ovr": 68,
+      "stats": {
+        "melody": 67,
+        "lyrics": 71,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_mk_089",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 19,
+      "points": 4,
+      "country": "North Macedonia",
+      "countryRu": "Северная Македония",
+      "iso": "mk",
+      "artist": "KALIOPI",
+      "song": "DOBRO VEČE I LAKU NOĆ",
+      "ovr": 68,
+      "stats": {
+        "melody": 72,
+        "lyrics": 66,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_us_090",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 19,
+      "points": 4,
+      "country": "USA",
+      "countryRu": "США",
+      "iso": "us",
+      "artist": "Chrissy Chlapecka",
+      "song": "Apollo",
+      "ovr": 68,
+      "stats": {
+        "melody": 67,
+        "lyrics": 64,
+        "instrumental": 72
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_de_091",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 22,
+      "points": 1,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "Julia Raich",
+      "song": "Ich will nur",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 69,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_at_092",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "TEYA",
+      "song": "Girls Like Girls",
+      "ovr": 60,
+      "stats": {
+        "melody": 62,
+        "lyrics": 63,
+        "instrumental": 55
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_bg_093",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Bulgaria",
+      "countryRu": "Болгария",
+      "iso": "bg",
+      "artist": "RASTA",
+      "song": "Harizmatika",
+      "ovr": 67,
+      "stats": {
+        "melody": 68,
+        "lyrics": 63,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_dk_094",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Denmark",
+      "countryRu": "Дания",
+      "iso": "dk",
+      "artist": "girl in red",
+      "song": "Too Much",
+      "ovr": 68,
+      "stats": {
+        "melody": 68,
+        "lyrics": 70,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_gr_095",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Greece",
+      "countryRu": "Греция",
+      "iso": "gr",
+      "artist": "Marina Satti",
+      "song": "LOLA",
+      "ovr": 60,
+      "stats": {
+        "melody": 55,
+        "lyrics": 63,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_ie_096",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Ireland",
+      "countryRu": "Ирландия",
+      "iso": "ie",
+      "artist": "Jacob Collier",
+      "song": "WELLLL",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 64,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_it_097",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "ANNA",
+      "song": "DÉSOLÉE",
+      "ovr": 65,
+      "stats": {
+        "melody": 66,
+        "lyrics": 66,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_md_098",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Zdob și Zdub",
+      "song": "Pas de cumpără noroc",
+      "ovr": 61,
+      "stats": {
+        "melody": 62,
+        "lyrics": 63,
+        "instrumental": 58
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_no_099",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Norway",
+      "countryRu": "Норвегия",
+      "iso": "no",
+      "artist": "Kyle Alessandro",
+      "song": "Model",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 66,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_es_100",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Spain",
+      "countryRu": "Испания",
+      "iso": "es",
+      "artist": "Melody",
+      "song": "El Apagón",
+      "ovr": 66,
+      "stats": {
+        "melody": 64,
+        "lyrics": 67,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_se_101",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "Viagra Boys",
+      "song": "The Bog Body",
+      "ovr": 65,
+      "stats": {
+        "melody": 63,
+        "lyrics": 69,
+        "instrumental": 62
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s5_ch_102",
+      "season": 5,
+      "city": "Helsinki",
+      "place": 23,
+      "points": 0,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "PIA MARIA",
+      "song": "Mess with me",
+      "ovr": 67,
+      "stats": {
+        "melody": 68,
+        "lyrics": 66,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_ua_103",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 1,
+      "points": 71,
+      "country": "Ukraine",
+      "countryRu": "Украина",
+      "iso": "ua",
+      "artist": "THE HARDKISS",
+      "song": "AiAiAi",
+      "ovr": 95,
+      "stats": {
+        "melody": 97,
+        "lyrics": 93,
+        "instrumental": 94
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s6_fr_104",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 2,
+      "points": 66,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "IGORRR",
+      "song": "Daemoni",
+      "ovr": 92,
+      "stats": {
+        "melody": 91,
+        "lyrics": 90,
+        "instrumental": 95
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s6_pl_105",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 3,
+      "points": 63,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "Deluzja",
+      "song": "Tęsknię",
+      "ovr": 92,
+      "stats": {
+        "melody": 90,
+        "lyrics": 96,
+        "instrumental": 91
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s6_de_106",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 4,
+      "points": 61,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "AYLIVA",
+      "song": "Wie?",
+      "ovr": 86,
+      "stats": {
+        "melody": 83,
+        "lyrics": 91,
+        "instrumental": 85
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s6_ru_107",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 5,
+      "points": 56,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "Андрей Катиков",
+      "song": "Остаться собой",
+      "ovr": 84,
+      "stats": {
+        "melody": 86,
+        "lyrics": 80,
+        "instrumental": 87
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s6_ch_108",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 6,
+      "points": 41,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "NINA CHUBA",
+      "song": "RAGE GIRL",
+      "ovr": 80,
+      "stats": {
+        "melody": 79,
+        "lyrics": 84,
+        "instrumental": 76
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s6_it_109",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 7,
+      "points": 38,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "Annalisa",
+      "song": "Esibizionista",
+      "ovr": 79,
+      "stats": {
+        "melody": 75,
+        "lyrics": 82,
+        "instrumental": 79
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s6_rs_110",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 8,
+      "points": 31,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "Djeca!",
+      "song": "Iz Sebe",
+      "ovr": 77,
+      "stats": {
+        "melody": 76,
+        "lyrics": 78,
+        "instrumental": 77
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_hr_111",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 9,
+      "points": 25,
+      "country": "Croatia",
+      "countryRu": "Хорватия",
+      "iso": "hr",
+      "artist": "Nika Turković",
+      "song": "dovoljna",
+      "ovr": 75,
+      "stats": {
+        "melody": 76,
+        "lyrics": 74,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_md_112",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 9,
+      "points": 25,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Сигарета Девственницы feat. #GOKUSHAT",
+      "song": "Моя Любовь",
+      "ovr": 75,
+      "stats": {
+        "melody": 72,
+        "lyrics": 78,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_lt_113",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 11,
+      "points": 20,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Black Spikes",
+      "song": "Kitas Tu",
+      "ovr": 74,
+      "stats": {
+        "melody": 75,
+        "lyrics": 70,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_mk_114",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 12,
+      "points": 19,
+      "country": "North Macedonia",
+      "countryRu": "Северная Македония",
+      "iso": "mk",
+      "artist": "Marija Spasovska",
+      "song": "Zabraneto",
+      "ovr": 73,
+      "stats": {
+        "melody": 71,
+        "lyrics": 73,
+        "instrumental": 74
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_se_115",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 13,
+      "points": 17,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "MOYKA",
+      "song": "Headlights",
+      "ovr": 72,
+      "stats": {
+        "melody": 71,
+        "lyrics": 74,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_ge_116",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 14,
+      "points": 12,
+      "country": "Georgia",
+      "countryRu": "Грузия",
+      "iso": "ge",
+      "artist": "GAZAN",
+      "song": "Я хочу быть как газан",
+      "ovr": 71,
+      "stats": {
+        "melody": 71,
+        "lyrics": 69,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_be_117",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 15,
+      "points": 9,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "Nova Twins",
+      "song": "N.O.V.A",
+      "ovr": 70,
+      "stats": {
+        "melody": 74,
+        "lyrics": 68,
+        "instrumental": 67
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_pt_118",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 15,
+      "points": 9,
+      "country": "Portugal",
+      "countryRu": "Португалия",
+      "iso": "pt",
+      "artist": "Sofia Camara",
+      "song": "Complicated",
+      "ovr": 70,
+      "stats": {
+        "melody": 66,
+        "lyrics": 73,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s6_gb_119",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 17,
+      "points": 8,
+      "country": "United Kingdom",
+      "countryRu": "Великобритания",
+      "iso": "gb",
+      "artist": "Miso Extra",
+      "song": "POP",
+      "ovr": 69,
+      "stats": {
+        "melody": 72,
+        "lyrics": 68,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_az_120",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 18,
+      "points": 3,
+      "country": "Azerbaijan",
+      "countryRu": "Азербайджан",
+      "iso": "az",
+      "artist": "Sevdaliza",
+      "song": "Messiah",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 64,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_dk_121",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 18,
+      "points": 3,
+      "country": "Denmark",
+      "countryRu": "Дания",
+      "iso": "dk",
+      "artist": "Kalaset",
+      "song": "Genopstår",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 68,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_lv_122",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 18,
+      "points": 3,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "GACHO",
+      "song": "Vējiem līdzi",
+      "ovr": 68,
+      "stats": {
+        "melody": 68,
+        "lyrics": 68,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_ad_123",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Morad & Baby Gang",
+      "song": "Sentir",
+      "ovr": 68,
+      "stats": {
+        "melody": 65,
+        "lyrics": 75,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_am_124",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Armenia",
+      "countryRu": "Армения",
+      "iso": "am",
+      "artist": "Arame & Anna",
+      "song": "Lcnum Enq Bajaknere",
+      "ovr": 64,
+      "stats": {
+        "melody": 65,
+        "lyrics": 60,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_au_125",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Australia",
+      "countryRu": "Австралия",
+      "iso": "au",
+      "artist": "Juicy Romance",
+      "song": "Bikini",
+      "ovr": 65,
+      "stats": {
+        "melody": 68,
+        "lyrics": 59,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_by_126",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "Jeremi Sikorski",
+      "song": "Cienie Przeszłości",
+      "ovr": 62,
+      "stats": {
+        "melody": 66,
+        "lyrics": 63,
+        "instrumental": 56
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_br_127",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Brazil",
+      "countryRu": "Бразилия",
+      "iso": "br",
+      "artist": "99dosmil",
+      "song": "Nada Escpecial",
+      "ovr": 65,
+      "stats": {
+        "melody": 65,
+        "lyrics": 69,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_ca_128",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "Emma Kade",
+      "song": "Blue Collar Man",
+      "ovr": 65,
+      "stats": {
+        "melody": 63,
+        "lyrics": 66,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_ee_129",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "KERMO MUREL",
+      "song": "Rahvalaul",
+      "ovr": 67,
+      "stats": {
+        "melody": 71,
+        "lyrics": 64,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_fi_130",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "ANI x VIIVI",
+      "song": "Lupaa et sä lähet",
+      "ovr": 64,
+      "stats": {
+        "melody": 60,
+        "lyrics": 66,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_gr_131",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Greece",
+      "countryRu": "Греция",
+      "iso": "gr",
+      "artist": "Johanna",
+      "song": "Na Mi Se Do Ksana",
+      "ovr": 66,
+      "stats": {
+        "melody": 68,
+        "lyrics": 63,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_hu_132",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Hungary",
+      "countryRu": "Венгрия",
+      "iso": "hu",
+      "artist": "Carson Coma, Krúbi, Beton.Hofi",
+      "song": "Purgatórium",
+      "ovr": 65,
+      "stats": {
+        "melody": 64,
+        "lyrics": 67,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_ie_133",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Ireland",
+      "countryRu": "Ирландия",
+      "iso": "ie",
+      "artist": "Holly Humberstone",
+      "song": "Cruel World",
+      "ovr": 68,
+      "stats": {
+        "melody": 64,
+        "lyrics": 71,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_il_134",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Israel",
+      "countryRu": "Израиль",
+      "iso": "il",
+      "artist": "Father Of Peace",
+      "song": "Bluish",
+      "ovr": 65,
+      "stats": {
+        "melody": 65,
+        "lyrics": 64,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_kz_135",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "AY YOLA",
+      "song": "Homay",
+      "ovr": 65,
+      "stats": {
+        "melody": 65,
+        "lyrics": 64,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_li_136",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Loi",
+      "song": "Red Eyes",
+      "ovr": 62,
+      "stats": {
+        "melody": 68,
+        "lyrics": 59,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_nl_137",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Netherlands",
+      "countryRu": "Нидерланды",
+      "iso": "nl",
+      "artist": "Samuel Welten",
+      "song": "Echte Liefde Is te Koop",
+      "ovr": 61,
+      "stats": {
+        "melody": 60,
+        "lyrics": 59,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s6_tr_138",
+      "season": 6,
+      "city": "Yekaterinburg",
+      "place": 21,
+      "points": 0,
+      "country": "Turkey",
+      "countryRu": "Турция",
+      "iso": "tr",
+      "artist": "Zeynep Bastık",
+      "song": "Destan",
+      "ovr": 60,
+      "stats": {
+        "melody": 63,
+        "lyrics": 60,
+        "instrumental": 58
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_lt_139",
+      "season": 7,
+      "city": "Cologne",
+      "place": 1,
+      "points": 154,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "šėtono močia",
+      "song": "Antivalstybė (yadabadaba)",
+      "ovr": 95,
+      "stats": {
+        "melody": 95,
+        "lyrics": 93,
+        "instrumental": 97
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s7_de_140",
+      "season": 7,
+      "city": "Cologne",
+      "place": 2,
+      "points": 126,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "Domiziana",
+      "song": "Dolce Vita",
+      "ovr": 91,
+      "stats": {
+        "melody": 91,
+        "lyrics": 92,
+        "instrumental": 89
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s7_ua_141",
+      "season": 7,
+      "city": "Cologne",
+      "place": 2,
+      "points": 126,
+      "country": "Ukraine",
+      "countryRu": "Украина",
+      "iso": "ua",
+      "artist": "20TOKENS",
+      "song": "I DON'T FEEL ANYTHING",
+      "ovr": 91,
+      "stats": {
+        "melody": 95,
+        "lyrics": 87,
+        "instrumental": 91
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s7_ge_142",
+      "season": 7,
+      "city": "Cologne",
+      "place": 4,
+      "points": 120,
+      "country": "Georgia",
+      "countryRu": "Грузия",
+      "iso": "ge",
+      "artist": "Alex Sandra",
+      "song": "BIOMASS",
+      "ovr": 84,
+      "stats": {
+        "melody": 81,
+        "lyrics": 85,
+        "instrumental": 87
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s7_lv_143",
+      "season": 7,
+      "city": "Cologne",
+      "place": 5,
+      "points": 103,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "Miks Galvanovskis",
+      "song": "Pakaļā",
+      "ovr": 82,
+      "stats": {
+        "melody": 79,
+        "lyrics": 83,
+        "instrumental": 84
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s7_li_144",
+      "season": 7,
+      "city": "Cologne",
+      "place": 6,
+      "points": 94,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Wavvyboi",
+      "song": "Wanderlust",
+      "ovr": 81,
+      "stats": {
+        "melody": 82,
+        "lyrics": 80,
+        "instrumental": 81
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s7_ba_145",
+      "season": 7,
+      "city": "Cologne",
+      "place": 7,
+      "points": 83,
+      "country": "Bosnia & Herzegovina",
+      "countryRu": "Босния и Герцеговина",
+      "iso": "ba",
+      "artist": "MIACH",
+      "song": "FAZA",
+      "ovr": 79,
+      "stats": {
+        "melody": 77,
+        "lyrics": 77,
+        "instrumental": 82
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s7_bg_146",
+      "season": 7,
+      "city": "Cologne",
+      "place": 8,
+      "points": 67,
+      "country": "Bulgaria",
+      "countryRu": "Болгария",
+      "iso": "bg",
+      "artist": "MIRO x ALMA",
+      "song": "Tam",
+      "ovr": 77,
+      "stats": {
+        "melody": 74,
+        "lyrics": 81,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_mc_147",
+      "season": 7,
+      "city": "Cologne",
+      "place": 9,
+      "points": 44,
+      "country": "Monaco",
+      "countryRu": "Монако",
+      "iso": "mc",
+      "artist": "Oria",
+      "song": "Soirée mondaine",
+      "ovr": 74,
+      "stats": {
+        "melody": 72,
+        "lyrics": 77,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_ch_148",
+      "season": 7,
+      "city": "Cologne",
+      "place": 10,
+      "points": 40,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "LYZA",
+      "song": "Tot",
+      "ovr": 74,
+      "stats": {
+        "melody": 77,
+        "lyrics": 75,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_az_149",
+      "season": 7,
+      "city": "Cologne",
+      "place": 11,
+      "points": 32,
+      "country": "Azerbaijan",
+      "countryRu": "Азербайджан",
+      "iso": "az",
+      "artist": "INJI",
+      "song": "I WANNA FEEL IT ALL",
+      "ovr": 73,
+      "stats": {
+        "melody": 71,
+        "lyrics": 75,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_ee_150",
+      "season": 7,
+      "city": "Cologne",
+      "place": 12,
+      "points": 29,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "Benjamin",
+      "song": "Badabim (My Kind Of Terapiaa)",
+      "ovr": 72,
+      "stats": {
+        "melody": 74,
+        "lyrics": 72,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_rs_151",
+      "season": 7,
+      "city": "Cologne",
+      "place": 12,
+      "points": 29,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "ZHIVA",
+      "song": "Atom",
+      "ovr": 72,
+      "stats": {
+        "melody": 72,
+        "lyrics": 72,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_gr_152",
+      "season": 7,
+      "city": "Cologne",
+      "place": 14,
+      "points": 27,
+      "country": "Greece",
+      "countryRu": "Греция",
+      "iso": "gr",
+      "artist": "MARINA",
+      "song": "Butterfly",
+      "ovr": 71,
+      "stats": {
+        "melody": 73,
+        "lyrics": 71,
+        "instrumental": 70
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_md_153",
+      "season": 7,
+      "city": "Cologne",
+      "place": 15,
+      "points": 22,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Dayana",
+      "song": "Doina",
+      "ovr": 70,
+      "stats": {
+        "melody": 67,
+        "lyrics": 70,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_fi_154",
+      "season": 7,
+      "city": "Cologne",
+      "place": 16,
+      "points": 18,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "HOKKA",
+      "song": "In The Darkness",
+      "ovr": 70,
+      "stats": {
+        "melody": 73,
+        "lyrics": 67,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s7_sm_155",
+      "season": 7,
+      "city": "Cologne",
+      "place": 17,
+      "points": 17,
+      "country": "San Marino",
+      "countryRu": "Сан-Марино",
+      "iso": "sm",
+      "artist": "MILLE",
+      "song": "C'est Fantastique",
+      "ovr": 69,
+      "stats": {
+        "melody": 70,
+        "lyrics": 64,
+        "instrumental": 73
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_se_156",
+      "season": 7,
+      "city": "Cologne",
+      "place": 18,
+      "points": 16,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "THROWN",
+      "song": "split",
+      "ovr": 69,
+      "stats": {
+        "melody": 67,
+        "lyrics": 67,
+        "instrumental": 72
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_at_157",
+      "season": 7,
+      "city": "Cologne",
+      "place": 19,
+      "points": 14,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "Mine",
+      "song": "Dunkel",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 64,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_il_158",
+      "season": 7,
+      "city": "Cologne",
+      "place": 19,
+      "points": 14,
+      "country": "Israel",
+      "countryRu": "Израиль",
+      "iso": "il",
+      "artist": "Noga Erez",
+      "song": "Stuck In Heaven",
+      "ovr": 68,
+      "stats": {
+        "melody": 70,
+        "lyrics": 71,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_am_159",
+      "season": 7,
+      "city": "Cologne",
+      "place": 21,
+      "points": 12,
+      "country": "Armenia",
+      "countryRu": "Армения",
+      "iso": "am",
+      "artist": "SAYAN",
+      "song": "Мальборо",
+      "ovr": 68,
+      "stats": {
+        "melody": 67,
+        "lyrics": 66,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_ru_160",
+      "season": 7,
+      "city": "Cologne",
+      "place": 21,
+      "points": 12,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "FLORA",
+      "song": "ХИП-ХОП БОГЕМА",
+      "ovr": 68,
+      "stats": {
+        "melody": 68,
+        "lyrics": 65,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_pt_161",
+      "season": 7,
+      "city": "Cologne",
+      "place": 23,
+      "points": 11,
+      "country": "Portugal",
+      "countryRu": "Португалия",
+      "iso": "pt",
+      "artist": "Sofía Martín",
+      "song": "I LOVE SPAIN",
+      "ovr": 67,
+      "stats": {
+        "melody": 70,
+        "lyrics": 62,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_ad_162",
+      "season": 7,
+      "city": "Cologne",
+      "place": 24,
+      "points": 10,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Drugos",
+      "song": "No queda tiempo",
+      "ovr": 67,
+      "stats": {
+        "melody": 67,
+        "lyrics": 65,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_mk_163",
+      "season": 7,
+      "city": "Cologne",
+      "place": 24,
+      "points": 10,
+      "country": "North Macedonia",
+      "countryRu": "Северная Македония",
+      "iso": "mk",
+      "artist": "Antonia Gigovska",
+      "song": "Specijalista",
+      "ovr": 67,
+      "stats": {
+        "melody": 68,
+        "lyrics": 64,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_fr_164",
+      "season": 7,
+      "city": "Cologne",
+      "place": 26,
+      "points": 9,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "NOVELISTS",
+      "song": "Say My Name",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 68,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_by_165",
+      "season": 7,
+      "city": "Cologne",
+      "place": 27,
+      "points": 8,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "мартин",
+      "song": "жду тебя",
+      "ovr": 66,
+      "stats": {
+        "melody": 66,
+        "lyrics": 69,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_us_166",
+      "season": 7,
+      "city": "Cologne",
+      "place": 27,
+      "points": 8,
+      "country": "United States",
+      "countryRu": "США",
+      "iso": "us",
+      "artist": "PEGGY",
+      "song": "Frankenstein",
+      "ovr": 66,
+      "stats": {
+        "melody": 68,
+        "lyrics": 66,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_ca_167",
+      "season": 7,
+      "city": "Cologne",
+      "place": 29,
+      "points": 7,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "Against The Current",
+      "song": "Dead Man Walking",
+      "ovr": 65,
+      "stats": {
+        "melody": 66,
+        "lyrics": 67,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_hr_168",
+      "season": 7,
+      "city": "Cologne",
+      "place": 30,
+      "points": 6,
+      "country": "Croatia",
+      "countryRu": "Хорватия",
+      "iso": "hr",
+      "artist": "Bad Daughter",
+      "song": "My Shrink Says Hi",
+      "ovr": 65,
+      "stats": {
+        "melody": 62,
+        "lyrics": 63,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_dk_169",
+      "season": 7,
+      "city": "Cologne",
+      "place": 31,
+      "points": 4,
+      "country": "Denmark",
+      "countryRu": "Дания",
+      "iso": "dk",
+      "artist": "Normandie",
+      "song": "Mayday",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 62,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_be_170",
+      "season": 7,
+      "city": "Cologne",
+      "place": 32,
+      "points": 3,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "PIERRE DE MAERE",
+      "song": "Je pense à vous",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 64,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_hu_171",
+      "season": 7,
+      "city": "Cologne",
+      "place": 33,
+      "points": 1,
+      "country": "Hungary",
+      "countryRu": "Венгрия",
+      "iso": "hu",
+      "artist": "ZÓRA",
+      "song": "Plan For You",
+      "ovr": 63,
+      "stats": {
+        "melody": 65,
+        "lyrics": 61,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_ie_172",
+      "season": 7,
+      "city": "Cologne",
+      "place": 34,
+      "points": 0,
+      "country": "Ireland",
+      "countryRu": "Ирландия",
+      "iso": "ie",
+      "artist": "NewDad",
+      "song": "Misery",
+      "ovr": 60,
+      "stats": {
+        "melody": 61,
+        "lyrics": 58,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_kz_173",
+      "season": 7,
+      "city": "Cologne",
+      "place": 34,
+      "points": 0,
+      "country": "Kazakhstan",
+      "countryRu": "Казахстан",
+      "iso": "kz",
+      "artist": "ACE",
+      "song": "Bolek",
+      "ovr": 60,
+      "stats": {
+        "melody": 59,
+        "lyrics": 58,
+        "instrumental": 63
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_pl_174",
+      "season": 7,
+      "city": "Cologne",
+      "place": 34,
+      "points": 0,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "Roxie",
+      "song": "Codzienność",
+      "ovr": 62,
+      "stats": {
+        "melody": 60,
+        "lyrics": 61,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_sk_175",
+      "season": 7,
+      "city": "Cologne",
+      "place": 34,
+      "points": 0,
+      "country": "Slovakia",
+      "countryRu": "Словакия",
+      "iso": "sk",
+      "artist": "ADÉLA",
+      "song": "KGB",
+      "ovr": 63,
+      "stats": {
+        "melody": 63,
+        "lyrics": 64,
+        "instrumental": 61
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s7_tr_176",
+      "season": 7,
+      "city": "Cologne",
+      "place": 34,
+      "points": 0,
+      "country": "Turkiye",
+      "countryRu": "Турция",
+      "iso": "tr",
+      "artist": "Nanul",
+      "song": "Au",
+      "ovr": 60,
+      "stats": {
+        "melody": 61,
+        "lyrics": 63,
+        "instrumental": 56
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_ch_177",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 1,
+      "points": 111,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "ELUVEITIE",
+      "song": "Awen",
+      "ovr": 95,
+      "stats": {
+        "melody": 93,
+        "lyrics": 99,
+        "instrumental": 93
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s8_be_178",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 2,
+      "points": 93,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "VICKY",
+      "song": "hose runter",
+      "ovr": 91,
+      "stats": {
+        "melody": 91,
+        "lyrics": 89,
+        "instrumental": 92
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s8_dk_179",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 3,
+      "points": 90,
+      "country": "Denmark",
+      "countryRu": "Дания",
+      "iso": "dk",
+      "artist": "Isak Danielson",
+      "song": "Stockholm",
+      "ovr": 91,
+      "stats": {
+        "melody": 94,
+        "lyrics": 87,
+        "instrumental": 91
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s8_mx_180",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 4,
+      "points": 83,
+      "country": "Mexico",
+      "countryRu": "Мексика",
+      "iso": "mx",
+      "artist": "The Warning",
+      "song": "Kerosene",
+      "ovr": 84,
+      "stats": {
+        "melody": 83,
+        "lyrics": 86,
+        "instrumental": 82
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s8_ba_181",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 5,
+      "points": 82,
+      "country": "Bosnia & Herzegovina",
+      "countryRu": "Босния и Герцеговина",
+      "iso": "ba",
+      "artist": "MARCELA",
+      "song": "Hate that I love ya",
+      "ovr": 83,
+      "stats": {
+        "melody": 83,
+        "lyrics": 83,
+        "instrumental": 83
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s8_at_182",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 6,
+      "points": 79,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "Berq",
+      "song": "Lamia",
+      "ovr": 83,
+      "stats": {
+        "melody": 83,
+        "lyrics": 85,
+        "instrumental": 80
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s8_hr_183",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 7,
+      "points": 63,
+      "country": "Croatia",
+      "countryRu": "Хорватия",
+      "iso": "hr",
+      "artist": "Niara",
+      "song": "end up dead",
+      "ovr": 80,
+      "stats": {
+        "melody": 82,
+        "lyrics": 81,
+        "instrumental": 76
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s8_ge_184",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 8,
+      "points": 60,
+      "country": "Georgia",
+      "countryRu": "Грузия",
+      "iso": "ge",
+      "artist": "Azer Nasibov",
+      "song": "Senin Ureyin",
+      "ovr": 79,
+      "stats": {
+        "melody": 81,
+        "lyrics": 76,
+        "instrumental": 79
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s8_au_185",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 9,
+      "points": 49,
+      "country": "Australia",
+      "countryRu": "Австралия",
+      "iso": "au",
+      "artist": "Charlotte MacInnes",
+      "song": "Struck",
+      "ovr": 77,
+      "stats": {
+        "melody": 76,
+        "lyrics": 77,
+        "instrumental": 79
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_ua_186",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 10,
+      "points": 47,
+      "country": "Ukraine",
+      "countryRu": "Украина",
+      "iso": "ua",
+      "artist": "Лея",
+      "song": "Ілюзія головного героя",
+      "ovr": 77,
+      "stats": {
+        "melody": 75,
+        "lyrics": 79,
+        "instrumental": 77
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_ee_187",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 11,
+      "points": 44,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "Cecilia",
+      "song": "SULL&FAME",
+      "ovr": 76,
+      "stats": {
+        "melody": 77,
+        "lyrics": 79,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_am_188",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 12,
+      "points": 36,
+      "country": "Armenia",
+      "countryRu": "Армения",
+      "iso": "am",
+      "artist": "Arkadi Dumikyan",
+      "song": "Come to Armenia",
+      "ovr": 74,
+      "stats": {
+        "melody": 72,
+        "lyrics": 72,
+        "instrumental": 79
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_bg_189",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 12,
+      "points": 36,
+      "country": "Bulgaria",
+      "countryRu": "Болгария",
+      "iso": "bg",
+      "artist": "tlen",
+      "song": "patnik",
+      "ovr": 74,
+      "stats": {
+        "melody": 75,
+        "lyrics": 73,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_lv_190",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 14,
+      "points": 32,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "SEVER",
+      "song": "Believer",
+      "ovr": 73,
+      "stats": {
+        "melody": 73,
+        "lyrics": 75,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_se_191",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 15,
+      "points": 30,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "Ronia",
+      "song": "Star Drifting",
+      "ovr": 73,
+      "stats": {
+        "melody": 71,
+        "lyrics": 74,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_by_192",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 16,
+      "points": 28,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "Mission Jupiter",
+      "song": "Human Nature",
+      "ovr": 72,
+      "stats": {
+        "melody": 69,
+        "lyrics": 77,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_sm_193",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 16,
+      "points": 28,
+      "country": "San Marino",
+      "countryRu": "Сан-Марино",
+      "iso": "sm",
+      "artist": "Фанмили ТВ",
+      "song": "суп с крабом",
+      "ovr": 72,
+      "stats": {
+        "melody": 76,
+        "lyrics": 74,
+        "instrumental": 66
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_ad_194",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 18,
+      "points": 27,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "La Parade",
+      "song": "Shakespeare",
+      "ovr": 71,
+      "stats": {
+        "melody": 76,
+        "lyrics": 69,
+        "instrumental": 68
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_lt_195",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 19,
+      "points": 24,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Black Spikes",
+      "song": "REVANA",
+      "ovr": 71,
+      "stats": {
+        "melody": 76,
+        "lyrics": 67,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_hu_196",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 20,
+      "points": 23,
+      "country": "Hungary",
+      "countryRu": "Венгрия",
+      "iso": "hu",
+      "artist": "Itinera",
+      "song": "Idegen",
+      "ovr": 70,
+      "stats": {
+        "melody": 69,
+        "lyrics": 71,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_ie_197",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 21,
+      "points": 22,
+      "country": "Ireland",
+      "countryRu": "Ирландия",
+      "iso": "ie",
+      "artist": "Fat Dog",
+      "song": "Go Fuck Urself",
+      "ovr": 70,
+      "stats": {
+        "melody": 73,
+        "lyrics": 71,
+        "instrumental": 67
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s8_fr_198",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 22,
+      "points": 18,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "REVNOIR",
+      "song": "New World",
+      "ovr": 69,
+      "stats": {
+        "melody": 67,
+        "lyrics": 73,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_li_199",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 23,
+      "points": 17,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Mathea",
+      "song": "Einfach Nichts",
+      "ovr": 68,
+      "stats": {
+        "melody": 67,
+        "lyrics": 70,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_rs_200",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 23,
+      "points": 17,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "Bejbi Motorola x Mimi Mercedez",
+      "song": "Još da traje",
+      "ovr": 68,
+      "stats": {
+        "melody": 69,
+        "lyrics": 71,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_it_201",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 25,
+      "points": 14,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "CLARA, sangiovann",
+      "song": "LE RAGAZZE",
+      "ovr": 67,
+      "stats": {
+        "melody": 68,
+        "lyrics": 65,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_de_202",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 26,
+      "points": 11,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "Drunken Masters & 2lade",
+      "song": "Dumm Diggi Dumm",
+      "ovr": 67,
+      "stats": {
+        "melody": 68,
+        "lyrics": 67,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_no_203",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 27,
+      "points": 10,
+      "country": "Norway",
+      "countryRu": "Норвегия",
+      "iso": "no",
+      "artist": "SELF DECEPTION",
+      "song": "BREAK!",
+      "ovr": 66,
+      "stats": {
+        "melody": 64,
+        "lyrics": 65,
+        "instrumental": 69
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_kr_204",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 28,
+      "points": 8,
+      "country": "Republic of Korea",
+      "countryRu": "Республика Корея",
+      "iso": "kr",
+      "artist": "DRP IAN",
+      "song": "No Mercy",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 66,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_es_205",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 28,
+      "points": 8,
+      "country": "Spain",
+      "countryRu": "Испания",
+      "iso": "es",
+      "artist": "Vicco",
+      "song": "BAILAR Y LLORAR",
+      "ovr": 66,
+      "stats": {
+        "melody": 66,
+        "lyrics": 66,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_us_206",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 30,
+      "points": 7,
+      "country": "United States",
+      "countryRu": "США",
+      "iso": "us",
+      "artist": "Magdalene",
+      "song": "DJesus",
+      "ovr": 65,
+      "stats": {
+        "melody": 68,
+        "lyrics": 61,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_ca_207",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 31,
+      "points": 6,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "Adam Lambert",
+      "song": "CLOUD 9",
+      "ovr": 65,
+      "stats": {
+        "melody": 69,
+        "lyrics": 62,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_pt_208",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 32,
+      "points": 5,
+      "country": "Portugal",
+      "countryRu": "Португалия",
+      "iso": "pt",
+      "artist": "Álvaro De Luna",
+      "song": "Dime dónde estás",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 65,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_md_209",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 33,
+      "points": 3,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "Tosh",
+      "song": "Chisinau",
+      "ovr": 64,
+      "stats": {
+        "melody": 63,
+        "lyrics": 61,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_gb_210",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 33,
+      "points": 3,
+      "country": "United Kingdom",
+      "countryRu": "Великобритания",
+      "iso": "gb",
+      "artist": "Tsatsamis",
+      "song": "Angelina",
+      "ovr": 64,
+      "stats": {
+        "melody": 64,
+        "lyrics": 62,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_tr_211",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 35,
+      "points": 1,
+      "country": "Turkiye",
+      "countryRu": "Турция",
+      "iso": "tr",
+      "artist": "Rana Türkyılmaz",
+      "song": "Başka Hikaye",
+      "ovr": 63,
+      "stats": {
+        "melody": 64,
+        "lyrics": 60,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_fi_212",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 36,
+      "points": 0,
+      "country": "Finland",
+      "countryRu": "Финляндия",
+      "iso": "fi",
+      "artist": "Cledos",
+      "song": "Itsekäs",
+      "ovr": 63,
+      "stats": {
+        "melody": 62,
+        "lyrics": 67,
+        "instrumental": 59
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s8_ru_213",
+      "season": 8,
+      "city": "Vilnius",
+      "place": 36,
+      "points": 0,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "meow! dammit",
+      "song": "Get The Bag",
+      "ovr": 62,
+      "stats": {
+        "melody": 63,
+        "lyrics": 66,
+        "instrumental": 57
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_dk_214",
+      "season": 9,
+      "city": "Nice",
+      "place": 1,
+      "points": 57,
+      "country": "Denmark",
+      "countryRu": "Дания",
+      "iso": "dk",
+      "artist": "Von Quar",
+      "song": "Kraftidiot",
+      "ovr": 95,
+      "stats": {
+        "melody": 93,
+        "lyrics": 97,
+        "instrumental": 94
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s9_pl_215",
+      "season": 9,
+      "city": "Nice",
+      "place": 2,
+      "points": 51,
+      "country": "Poland",
+      "countryRu": "Польша",
+      "iso": "pl",
+      "artist": "GIRLZ",
+      "song": "GIRLZ",
+      "ovr": 92,
+      "stats": {
+        "melody": 86,
+        "lyrics": 96,
+        "instrumental": 93
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s9_gr_216",
+      "season": 9,
+      "city": "Nice",
+      "place": 3,
+      "points": 49,
+      "country": "Greece",
+      "countryRu": "Греция",
+      "iso": "gr",
+      "artist": "ELEKTRE",
+      "song": "KOKAÏNI",
+      "ovr": 91,
+      "stats": {
+        "melody": 93,
+        "lyrics": 93,
+        "instrumental": 87
+      },
+      "rarity": "gold"
+    },
+    {
+      "id": "s9_li_217",
+      "season": 9,
+      "city": "Nice",
+      "place": 4,
+      "points": 48,
+      "country": "Liechtenstein",
+      "countryRu": "Лихтенштейн",
+      "iso": "li",
+      "artist": "Ladina",
+      "song": "Scars On Your Heart",
+      "ovr": 85,
+      "stats": {
+        "melody": 90,
+        "lyrics": 85,
+        "instrumental": 81
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_ba_218",
+      "season": 9,
+      "city": "Nice",
+      "place": 5,
+      "points": 47,
+      "country": "Bosnia & Herzegovina",
+      "countryRu": "Босния и Герцеговина",
+      "iso": "ba",
+      "artist": "Ananda",
+      "song": "HEAR ME NOW",
+      "ovr": 85,
+      "stats": {
+        "melody": 82,
+        "lyrics": 86,
+        "instrumental": 86
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_be_219",
+      "season": 9,
+      "city": "Nice",
+      "place": 6,
+      "points": 40,
+      "country": "Belgium",
+      "countryRu": "Бельгия",
+      "iso": "be",
+      "artist": "Pommelien Thijs",
+      "song": "Ben je Klaar?",
+      "ovr": 82,
+      "stats": {
+        "melody": 81,
+        "lyrics": 82,
+        "instrumental": 84
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_de_220",
+      "season": 9,
+      "city": "Nice",
+      "place": 7,
+      "points": 38,
+      "country": "Germany",
+      "countryRu": "Германия",
+      "iso": "de",
+      "artist": "Marie Wegener",
+      "song": "Weißt Du?",
+      "ovr": 82,
+      "stats": {
+        "melody": 81,
+        "lyrics": 81,
+        "instrumental": 83
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_ee_221",
+      "season": 9,
+      "city": "Nice",
+      "place": 8,
+      "points": 36,
+      "country": "Estonia",
+      "countryRu": "Эстония",
+      "iso": "ee",
+      "artist": "KIKI",
+      "song": "Kuolemantanssi",
+      "ovr": 81,
+      "stats": {
+        "melody": 80,
+        "lyrics": 79,
+        "instrumental": 85
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_gb_222",
+      "season": 9,
+      "city": "Nice",
+      "place": 9,
+      "points": 34,
+      "country": "United Kingdom",
+      "countryRu": "Великобритания",
+      "iso": "gb",
+      "artist": "Valencia Grace",
+      "song": "S!ut",
+      "ovr": 80,
+      "stats": {
+        "melody": 78,
+        "lyrics": 79,
+        "instrumental": 83
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_lv_223",
+      "season": 9,
+      "city": "Nice",
+      "place": 10,
+      "points": 33,
+      "country": "Latvia",
+      "countryRu": "Латвия",
+      "iso": "lv",
+      "artist": "MORPHIDE",
+      "song": "Take Me Back To The Other Side",
+      "ovr": 79,
+      "stats": {
+        "melody": 76,
+        "lyrics": 82,
+        "instrumental": 78
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_mx_224",
+      "season": 9,
+      "city": "Nice",
+      "place": 11,
+      "points": 31,
+      "country": "Mexico",
+      "countryRu": "Мексика",
+      "iso": "mx",
+      "artist": "Malcriada",
+      "song": "KEROSENO",
+      "ovr": 78,
+      "stats": {
+        "melody": 79,
+        "lyrics": 80,
+        "instrumental": 74
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_am_225",
+      "season": 9,
+      "city": "Nice",
+      "place": 12,
+      "points": 30,
+      "country": "Armenia",
+      "countryRu": "Армения",
+      "iso": "am",
+      "artist": "SINI",
+      "song": "Black Window Blues",
+      "ovr": 78,
+      "stats": {
+        "melody": 74,
+        "lyrics": 76,
+        "instrumental": 84
+      },
+      "rarity": "silver"
+    },
+    {
+      "id": "s9_au_226",
+      "season": 9,
+      "city": "Nice",
+      "place": 13,
+      "points": 28,
+      "country": "Australia",
+      "countryRu": "Австралия",
+      "iso": "au",
+      "artist": "Alison Wonderland, Ninajirachi",
+      "song": "Heaven",
+      "ovr": 77,
+      "stats": {
+        "melody": 74,
+        "lyrics": 79,
+        "instrumental": 78
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_by_227",
+      "season": 9,
+      "city": "Nice",
+      "place": 14,
+      "points": 27,
+      "country": "Belarus",
+      "countryRu": "Беларусь",
+      "iso": "by",
+      "artist": "Борисовский тракт",
+      "song": "Лето",
+      "ovr": 76,
+      "stats": {
+        "melody": 81,
+        "lyrics": 73,
+        "instrumental": 74
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_ge_228",
+      "season": 9,
+      "city": "Nice",
+      "place": 15,
+      "points": 26,
+      "country": "Georgia",
+      "countryRu": "Грузия",
+      "iso": "ge",
+      "artist": "Сосо Павлиашвили, X-date, South Bunch",
+      "song": "Мир это ты",
+      "ovr": 76,
+      "stats": {
+        "melody": 75,
+        "lyrics": 79,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_lt_229",
+      "season": 9,
+      "city": "Nice",
+      "place": 16,
+      "points": 22,
+      "country": "Lithuania",
+      "countryRu": "Литва",
+      "iso": "lt",
+      "artist": "Mandragora",
+      "song": "Shadows Of The Fallen",
+      "ovr": 74,
+      "stats": {
+        "melody": 77,
+        "lyrics": 69,
+        "instrumental": 76
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_es_230",
+      "season": 9,
+      "city": "Nice",
+      "place": 16,
+      "points": 22,
+      "country": "Spain",
+      "countryRu": "Испания",
+      "iso": "es",
+      "artist": "Daniela Blasco",
+      "song": "SELENA",
+      "ovr": 74,
+      "stats": {
+        "melody": 73,
+        "lyrics": 75,
+        "instrumental": 74
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_ru_231",
+      "season": 9,
+      "city": "Nice",
+      "place": 18,
+      "points": 19,
+      "country": "Russia",
+      "countryRu": "Россия",
+      "iso": "ru",
+      "artist": "ivanzolo2004",
+      "song": "Burger 2 Burger 3",
+      "ovr": 73,
+      "stats": {
+        "melody": 76,
+        "lyrics": 71,
+        "instrumental": 72
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_hr_232",
+      "season": 9,
+      "city": "Nice",
+      "place": 19,
+      "points": 16,
+      "country": "Croatia",
+      "countryRu": "Хорватия",
+      "iso": "hr",
+      "artist": "Sara Zinaic",
+      "song": "Ona I Ja",
+      "ovr": 72,
+      "stats": {
+        "melody": 71,
+        "lyrics": 76,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_ch_233",
+      "season": 9,
+      "city": "Nice",
+      "place": 19,
+      "points": 16,
+      "country": "Switzerland",
+      "countryRu": "Швейцария",
+      "iso": "ch",
+      "artist": "Sääftig x Takeo Ischi",
+      "song": "YODEL TECHNO",
+      "ovr": 72,
+      "stats": {
+        "melody": 70,
+        "lyrics": 73,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_rs_234",
+      "season": 9,
+      "city": "Nice",
+      "place": 21,
+      "points": 15,
+      "country": "Serbia",
+      "countryRu": "Сербия",
+      "iso": "rs",
+      "artist": "PHRENIA",
+      "song": "Már nem fáj",
+      "ovr": 71,
+      "stats": {
+        "melody": 73,
+        "lyrics": 71,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_us_235",
+      "season": 9,
+      "city": "Nice",
+      "place": 21,
+      "points": 15,
+      "country": "United States",
+      "countryRu": "США",
+      "iso": "us",
+      "artist": "Maiah Manser",
+      "song": "Feeling It All",
+      "ovr": 71,
+      "stats": {
+        "melody": 71,
+        "lyrics": 68,
+        "instrumental": 73
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_at_236",
+      "season": 9,
+      "city": "Nice",
+      "place": 23,
+      "points": 14,
+      "country": "Austria",
+      "countryRu": "Австрия",
+      "iso": "at",
+      "artist": "My Ugly Clementine",
+      "song": "Confidence",
+      "ovr": 70,
+      "stats": {
+        "melody": 71,
+        "lyrics": 65,
+        "instrumental": 75
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_br_237",
+      "season": 9,
+      "city": "Nice",
+      "place": 23,
+      "points": 14,
+      "country": "Brazil",
+      "countryRu": "Бразилия",
+      "iso": "br",
+      "artist": "Lia Clark & MC Carol",
+      "song": "8 HORAS DE PRAZER",
+      "ovr": 70,
+      "stats": {
+        "melody": 64,
+        "lyrics": 74,
+        "instrumental": 71
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_ie_238",
+      "season": 9,
+      "city": "Nice",
+      "place": 23,
+      "points": 14,
+      "country": "Ireland",
+      "countryRu": "Ирландия",
+      "iso": "ie",
+      "artist": "Yellow Days",
+      "song": "Sharon",
+      "ovr": 70,
+      "stats": {
+        "melody": 68,
+        "lyrics": 72,
+        "instrumental": 69
+      },
+      "rarity": "bronze"
+    },
+    {
+      "id": "s9_fr_239",
+      "season": 9,
+      "city": "Nice",
+      "place": 26,
+      "points": 13,
+      "country": "France",
+      "countryRu": "Франция",
+      "iso": "fr",
+      "artist": "VIANOVA",
+      "song": "Whatever Alright",
+      "ovr": 69,
+      "stats": {
+        "melody": 68,
+        "lyrics": 71,
+        "instrumental": 67
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_se_240",
+      "season": 9,
+      "city": "Nice",
+      "place": 27,
+      "points": 12,
+      "country": "Sweden",
+      "countryRu": "Швеция",
+      "iso": "se",
+      "artist": "Honningbarna",
+      "song": "Heute ist mein tag",
+      "ovr": 68,
+      "stats": {
+        "melody": 72,
+        "lyrics": 62,
+        "instrumental": 71
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_mk_241",
+      "season": 9,
+      "city": "Nice",
+      "place": 28,
+      "points": 10,
+      "country": "North Macedonia",
+      "countryRu": "Северная Македония",
+      "iso": "mk",
+      "artist": "Duper & Young Dadi",
+      "song": "Pretera",
+      "ovr": 67,
+      "stats": {
+        "melody": 67,
+        "lyrics": 70,
+        "instrumental": 64
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_sm_242",
+      "season": 9,
+      "city": "Nice",
+      "place": 29,
+      "points": 9,
+      "country": "San Marino",
+      "countryRu": "Сан-Марино",
+      "iso": "sm",
+      "artist": "фанмилиТВ",
+      "song": "Галя, выноси",
+      "ovr": 67,
+      "stats": {
+        "melody": 65,
+        "lyrics": 69,
+        "instrumental": 66
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_bg_243",
+      "season": 9,
+      "city": "Nice",
+      "place": 30,
+      "points": 8,
+      "country": "Bulgaria",
+      "countryRu": "Болгария",
+      "iso": "bg",
+      "artist": "Hayes & Y",
+      "song": "HOW COULD YOU?!?",
+      "ovr": 66,
+      "stats": {
+        "melody": 69,
+        "lyrics": 68,
+        "instrumental": 60
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_ca_244",
+      "season": 9,
+      "city": "Nice",
+      "place": 31,
+      "points": 7,
+      "country": "Canada",
+      "countryRu": "Канада",
+      "iso": "ca",
+      "artist": "Sueco и Blackbear",
+      "song": "ENEMY",
+      "ovr": 66,
+      "stats": {
+        "melody": 67,
+        "lyrics": 60,
+        "instrumental": 70
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_no_245",
+      "season": 9,
+      "city": "Nice",
+      "place": 32,
+      "points": 6,
+      "country": "Norway",
+      "countryRu": "Норвегия",
+      "iso": "no",
+      "artist": "UNÉN",
+      "song": "Dancing in Flames",
+      "ovr": 65,
+      "stats": {
+        "melody": 67,
+        "lyrics": 63,
+        "instrumental": 65
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_md_246",
+      "season": 9,
+      "city": "Nice",
+      "place": 33,
+      "points": 3,
+      "country": "Moldova",
+      "countryRu": "Молдова",
+      "iso": "md",
+      "artist": "COSMOS IN BUZUNAR",
+      "song": "I'M BACK",
+      "ovr": 64,
+      "stats": {
+        "melody": 67,
+        "lyrics": 67,
+        "instrumental": 57
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_hu_247",
+      "season": 9,
+      "city": "Nice",
+      "place": 34,
+      "points": 2,
+      "country": "Hungary",
+      "countryRu": "Венгрия",
+      "iso": "hu",
+      "artist": "Blahalouisiana",
+      "song": "veszélyes utcák",
+      "ovr": 63,
+      "stats": {
+        "melody": 64,
+        "lyrics": 66,
+        "instrumental": 58
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_ad_248",
+      "season": 9,
+      "city": "Nice",
+      "place": 35,
+      "points": 0,
+      "country": "Andorra",
+      "countryRu": "Андорра",
+      "iso": "ad",
+      "artist": "Victor Aupecle",
+      "song": "Safe Place",
+      "ovr": 65,
+      "stats": {
+        "melody": 67,
+        "lyrics": 61,
+        "instrumental": 68
+      },
+      "rarity": "common"
+    },
+    {
+      "id": "s9_it_249",
+      "season": 9,
+      "city": "Nice",
+      "place": 35,
+      "points": 0,
+      "country": "Italy",
+      "countryRu": "Италия",
+      "iso": "it",
+      "artist": "ANNA",
+      "song": "White Girl Wasted",
+      "ovr": 60,
+      "stats": {
+        "melody": 59,
+        "lyrics": 64,
+        "instrumental": 57
+      },
+      "rarity": "common"
+    }
+  ]
+}

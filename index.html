@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNITED BATTLE — Карточная игра The United Song Contest</title>
+  <meta name="description" content="Открывай паки, собирай карточки участников 1–9 сезонов The United Song Contest, строй состав и побеждай в музыкальных баттлах." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://flagcdn.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-orb bg-orb--1"></div>
+    <div class="bg-orb bg-orb--2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="#packs" class="brand" data-tab-link="packs">
+        <span class="brand__mark">✦</span>
+        <span class="brand__text">
+          <strong>UNITED BATTLE</strong>
+          <small>The United Song · S1–S9</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__btn is-active" data-tab="packs" type="button">Паки</button>
+        <button class="nav__btn" data-tab="battle" type="button">Баттл</button>
+        <button class="nav__btn" data-tab="squad" type="button">Состав</button>
+        <button class="nav__btn" data-tab="collection" type="button">Коллекция</button>
+      </nav>
+
+      <div class="topbar__actions">
+        <div class="currency-pill" title="Валюта: Ноты">
+          <span class="currency-pill__icon">🎵</span>
+          <span id="notesBalance" class="currency-pill__val">1 500</span>
+          <span class="currency-pill__label">Нот</span>
+        </div>
+
+        <button id="soundToggleBtn" class="icon-btn" type="button" title="Звук включён" aria-label="Переключить звук">🔊</button>
+
+        <button id="authOpenBtn" class="auth-btn" type="button">
+          <span id="authStatusDot" class="status-dot status-dot--local"></span>
+          <span id="authBtnLabel">Войти</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- PACKS VIEW -->
+    <section id="view-packs" class="view is-active" aria-labelledby="packsHeading">
+      <div class="section-head">
+        <div>
+          <h1 id="packsHeading" class="page-title">Магазин паков</h1>
+          <p class="page-sub">Собирай 249 участников из 1–9 сезонов The United Song Contest. Золотые карточки (OVR 86+) открываются с особой сценической анимацией.</p>
+        </div>
+        <div class="daily-box">
+          <button id="dailyBonusBtn" class="btn btn--accent" type="button">🎁 Ежедневный бонус (+350 🎵)</button>
+          <button id="sellDupesBtn" class="btn btn--ghost" type="button">♻️ Продать дубликаты (<span id="dupeCount">0</span>)</button>
+        </div>
+      </div>
+
+      <div id="packsGrid" class="packs-grid"></div>
+
+      <div id="packRevealSection" class="reveal-stage is-hidden" aria-live="polite">
+        <div class="reveal-stage__head">
+          <div>
+            <h2 id="revealTitle">Открытие пака</h2>
+            <p id="revealSubtitle" class="muted">Нажми на карточку, чтобы посмотреть клип и статистику</p>
+          </div>
+          <div class="reveal-stage__actions">
+            <button id="openAnotherBtn" class="btn btn--primary" type="button">Открыть ещё</button>
+            <button id="closeRevealBtn" class="btn btn--ghost" type="button">Скрыть</button>
+          </div>
+        </div>
+        <div id="revealCardsGrid" class="cards-grid cards-grid--reveal"></div>
+      </div>
+    </section>
+
+    <!-- BATTLE VIEW -->
+    <section id="view-battle" class="view" aria-labelledby="battleHeading">
+      <div class="section-head">
+        <div>
+          <h1 id="battleHeading" class="page-title">Сцена баттла</h1>
+          <p class="page-sub">Выбирай категорию (Мелодия, Текст, Инструментал или Общий рейтинг) в каждом из 5 раундов и зарабатывай Ноты.</p>
+        </div>
+        <div class="record-pill">
+          <span>Победы: <strong id="winsCount">0</strong></span>
+          <span>Поражения: <strong id="lossesCount">0</strong></span>
+        </div>
+      </div>
+
+      <div id="battleLobby" class="battle-lobby">
+        <div class="tier-grid">
+          <article class="tier-card" data-difficulty="easy">
+            <span class="tier-card__badge">Этап 1</span>
+            <h3>Квалификация</h3>
+            <p>Соперники OVR 62–76. Идеально для стартового состава.</p>
+            <div class="tier-card__reward">Награда: <strong>+160 🎵</strong></div>
+            <button class="btn btn--primary start-battle-btn" data-difficulty="easy" type="button">Начать баттл</button>
+          </article>
+
+          <article class="tier-card tier-card--mid" data-difficulty="medium">
+            <span class="tier-card__badge">Этап 2</span>
+            <h3>Полуфинал</h3>
+            <p>Сбалансированный состав OVR 72–84. Серьёзная проверка синергии.</p>
+            <div class="tier-card__reward">Награда: <strong>+320 🎵</strong></div>
+            <button class="btn btn--primary start-battle-btn" data-difficulty="medium" type="button">Начать баттл</button>
+          </article>
+
+          <article class="tier-card tier-card--hard" data-difficulty="hard">
+            <span class="tier-card__badge">Этап 3</span>
+            <h3>Гранд-финал</h3>
+            <p>Звёздный состав OVR 82–95. Максимальная награда за победу.</p>
+            <div class="tier-card__reward">Награда: <strong>+600 🎵</strong></div>
+            <button class="btn btn--accent start-battle-btn" data-difficulty="hard" type="button">Начать баттл</button>
+          </article>
+        </div>
+        <p id="battleSquadWarning" class="warning-banner is-hidden"></p>
+      </div>
+
+      <div id="battleArena" class="battle-arena is-hidden">
+        <div class="scoreboard">
+          <div class="scoreboard__side">
+            <span class="scoreboard__label">Твой состав</span>
+            <strong id="playerScore" class="scoreboard__pts">0</strong>
+          </div>
+          <div class="scoreboard__center">
+            <span id="battleRoundBadge" class="round-badge">Раунд 1 / 5</span>
+            <div id="battleStatusText" class="battle-status">Выбери категорию для дуэли</div>
+          </div>
+          <div class="scoreboard__side scoreboard__side--right">
+            <span class="scoreboard__label">Соперник</span>
+            <strong id="enemyScore" class="scoreboard__pts">0</strong>
+          </div>
+        </div>
+
+        <div class="duel-stage">
+          <div class="duel-slot">
+            <div class="duel-slot__role" id="playerSlotRole">Слот 1</div>
+            <div id="playerDuelCard"></div>
+          </div>
+
+          <div class="duel-vs">
+            <div class="vs-circle">VS</div>
+            <div id="categoryPicker" class="category-picker">
+              <button class="cat-btn" data-cat="melody" type="button">Мелодия</button>
+              <button class="cat-btn" data-cat="lyrics" type="button">Текст</button>
+              <button class="cat-btn" data-cat="instrumental" type="button">Инструментал</button>
+              <button class="cat-btn cat-btn--ovr" data-cat="ovr" type="button">Общий рейтинг</button>
+            </div>
+            <button id="nextRoundBtn" class="btn btn--accent is-hidden" type="button">Следующий раунд →</button>
+          </div>
+
+          <div class="duel-slot">
+            <div class="duel-slot__role" id="enemySlotRole">Соперник</div>
+            <div id="enemyDuelCard"></div>
+          </div>
+        </div>
+
+        <div id="battleLog" class="battle-log"></div>
+        <div class="battle-footer">
+          <button id="quitBattleBtn" class="btn btn--ghost" type="button">Выйти в лобби</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SQUAD VIEW -->
+    <section id="view-squad" class="view" aria-labelledby="squadHeading">
+      <div class="section-head">
+        <div>
+          <h1 id="squadHeading" class="page-title">Мой состав</h1>
+          <p class="page-sub">Собери 5 участников на сцену. Каждый слот усиливает профильную характеристику, а общие сезоны и страны дают синергию.</p>
+        </div>
+        <div class="squad-actions">
+          <button id="autoSquadBtn" class="btn btn--primary" type="button">⚡ Автосбор лучшего</button>
+          <button id="clearSquadBtn" class="btn btn--ghost" type="button">Очистить</button>
+        </div>
+      </div>
+
+      <div class="squad-metrics">
+        <div class="metric-card">
+          <span>Рейтинг состава</span>
+          <strong id="squadOvr">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>Синергия</span>
+          <strong id="squadChem">0%</strong>
+        </div>
+        <div class="metric-card">
+          <span>Ср. Мелодия</span>
+          <strong id="squadMel">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>Ср. Текст</span>
+          <strong id="squadLyr">0</strong>
+        </div>
+        <div class="metric-card">
+          <span>Ср. Инструментал</span>
+          <strong id="squadIns">0</strong>
+        </div>
+      </div>
+
+      <div id="squadSlotsGrid" class="squad-grid"></div>
+    </section>
+
+    <!-- COLLECTION VIEW -->
+    <section id="view-collection" class="view" aria-labelledby="collectionHeading">
+      <div class="section-head">
+        <div>
+          <h1 id="collectionHeading" class="page-title">Коллекция участников</h1>
+          <p id="collectionProgress" class="page-sub">Собрано: 0 / 249 карточек</p>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <input id="searchInput" class="input" type="search" placeholder="Поиск по артисту, песне или стране..." autocomplete="off" />
+
+        <select id="seasonFilter" class="select" aria-label="Фильтр по сезону">
+          <option value="all">Все сезоны (1–9)</option>
+          <option value="1">Сезон 1 · Bern</option>
+          <option value="2">Сезон 2 · Vilnius</option>
+          <option value="3">Сезон 3 · Tiraspol</option>
+          <option value="4">Сезон 4 · Rīga</option>
+          <option value="5">Сезон 5 · Helsinki</option>
+          <option value="6">Сезон 6 · Yekaterinburg</option>
+          <option value="7">Сезон 7 · Cologne</option>
+          <option value="8">Сезон 8 · Vilnius</option>
+          <option value="9">Сезон 9 · Nice</option>
+        </select>
+
+        <select id="rarityFilter" class="select" aria-label="Фильтр по редкости">
+          <option value="all">Все редкости</option>
+          <option value="gold">Золотой (86+)</option>
+          <option value="silver">Серебристый (78–85)</option>
+          <option value="bronze">Бронзовый (70–77)</option>
+          <option value="common">Обычный (&lt;70)</option>
+        </select>
+
+        <select id="ownedFilter" class="select" aria-label="Фильтр по наличию">
+          <option value="all">Все карточки</option>
+          <option value="owned">Только мои</option>
+          <option value="missing">Недостающие</option>
+        </select>
+
+        <select id="sortFilter" class="select" aria-label="Сортировка">
+          <option value="ovr-desc">Рейтинг (сначала высокие)</option>
+          <option value="season-asc">Сезон (1 → 9)</option>
+          <option value="season-desc">Сезон (9 → 1)</option>
+          <option value="melody-desc">Мелодия</option>
+          <option value="lyrics-desc">Текст</option>
+          <option value="instrumental-desc">Инструментал</option>
+        </select>
+      </div>
+
+      <div id="collectionGrid" class="cards-grid"></div>
+
+      <div id="paginationBar" class="pagination"></div>
+    </section>
+  </main>
+
+  <!-- GOLD WALKOUT OVERLAY -->
+  <div id="goldWalkoutOverlay" class="walkout-overlay is-hidden" role="dialog" aria-modal="true" aria-label="Получена золотая карточка">
+    <canvas id="goldParticlesCanvas" class="walkout-canvas"></canvas>
+    <div class="walkout-rays"></div>
+    <div class="walkout-shockwave"></div>
+    <div class="walkout-stage">
+      <div id="walkoutTeaser" class="walkout-teaser">
+        <div class="walkout-tag">★ GOLD WALKOUT ★</div>
+        <div id="walkoutTeaserFlag" class="walkout-teaser__flag"></div>
+        <div id="walkoutTeaserMeta" class="walkout-teaser__meta"></div>
+        <div id="walkoutTeaserOvr" class="walkout-teaser__ovr"></div>
+      </div>
+      <div id="walkoutCardHolder" class="walkout-card-holder is-hidden"></div>
+      <button id="walkoutCloseBtn" class="btn btn--gold-solid walkout-close is-hidden" type="button">Забрать карточку ✨</button>
+    </div>
+  </div>
+
+  <!-- CARD DETAIL & CLIP MODAL -->
+  <div id="cardModal" class="modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle">
+    <div class="modal__backdrop" data-close-modal="cardModal"></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <button class="modal__close" data-close-modal="cardModal" type="button" aria-label="Закрыть">✕</button>
+      <div class="card-detail">
+        <div class="card-detail__left">
+          <div id="modalCardPreview"></div>
+          <div id="modalCardActions" class="card-detail__actions"></div>
+        </div>
+        <div class="card-detail__right">
+          <div class="clip-header">
+            <div>
+              <h2 id="cardModalTitle">Артист — Песня</h2>
+              <p id="cardModalMeta" class="muted"></p>
+            </div>
+            <button id="rematchClipBtn" class="btn btn--ghost btn--sm" type="button">🔄 Подобрать клип</button>
+          </div>
+
+          <div id="clipPlayerWrap" class="clip-player">
+            <div class="clip-placeholder">Загрузка клипа...</div>
+          </div>
+
+          <div class="clip-tools">
+            <div class="clip-manual">
+              <input id="customClipInput" class="input input--sm" type="url" placeholder="Вставить ссылку на YouTube-клип (опционально)..." />
+              <button id="saveCustomClipBtn" class="btn btn--primary btn--sm" type="button">Закрепить</button>
+            </div>
+            <div class="clip-links">
+              <a id="openYoutubeLink" class="btn btn--ghost btn--sm" href="#" target="_blank" rel="noopener noreferrer">▶ Найти клип на YouTube</a>
+              <a id="openYtMusicLink" class="btn btn--ghost btn--sm" href="#" target="_blank" rel="noopener noreferrer">🎵 YouTube Music</a>
+            </div>
+          </div>
+
+          <div id="modalStatsBars" class="detail-stats"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SQUAD PICKER MODAL -->
+  <div id="pickerModal" class="modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="pickerModalTitle">
+    <div class="modal__backdrop" data-close-modal="pickerModal"></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <button class="modal__close" data-close-modal="pickerModal" type="button" aria-label="Закрыть">✕</button>
+      <h2 id="pickerModalTitle">Выбрать карточку в слот</h2>
+      <div class="picker-bar">
+        <input id="pickerSearchInput" class="input" type="search" placeholder="Поиск среди твоих карточек..." autocomplete="off" />
+      </div>
+      <div id="pickerGrid" class="cards-grid cards-grid--compact"></div>
+    </div>
+  </div>
+
+  <!-- SUPABASE AUTH & SETTINGS MODAL -->
+  <div id="authModal" class="modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal__backdrop" data-close-modal="authModal"></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-close-modal="authModal" type="button" aria-label="Закрыть">✕</button>
+      <h2 id="authModalTitle">Аккаунт Supabase</h2>
+      <p id="supabaseStateBanner" class="info-banner"></p>
+
+      <div id="authLoggedInBox" class="auth-panel is-hidden">
+        <div class="profile-card">
+          <div class="profile-card__avatar" id="profileAvatar">U</div>
+          <div>
+            <strong id="profileUsername">Игрок</strong>
+            <div id="profileEmail" class="muted"></div>
+          </div>
+        </div>
+        <div class="auth-panel__actions">
+          <button id="syncNowBtn" class="btn btn--primary" type="button">☁️ Синхронизировать</button>
+          <button id="logoutBtn" class="btn btn--ghost" type="button">Выйти</button>
+        </div>
+      </div>
+
+      <div id="authFormsBox" class="auth-panel">
+        <div class="auth-tabs">
+          <button class="auth-tab is-active" data-auth-mode="login" type="button">Вход</button>
+          <button class="auth-tab" data-auth-mode="register" type="button">Регистрация</button>
+        </div>
+
+        <form id="authForm" class="form">
+          <div id="usernameFieldWrap" class="field is-hidden">
+            <label for="authUsername">Никнейм</label>
+            <input id="authUsername" class="input" type="text" minlength="2" maxlength="24" placeholder="Например: EuroMaster" />
+          </div>
+          <div class="field">
+            <label for="authEmail">Email (Логин)</label>
+            <input id="authEmail" class="input" type="email" required placeholder="player@example.com" />
+          </div>
+          <div class="field">
+            <label for="authPassword">Пароль</label>
+            <input id="authPassword" class="input" type="password" required minlength="6" placeholder="Минимум 6 символов" />
+          </div>
+          <div id="authErrorMsg" class="error-text is-hidden"></div>
+          <button id="authSubmitBtn" class="btn btn--primary btn--full" type="submit">Войти</button>
+        </form>
+      </div>
+
+      <details class="config-details">
+        <summary>⚙️ Настройка ключей Supabase и YouTube API</summary>
+        <form id="configForm" class="form form--compact">
+          <div class="field">
+            <label for="cfgSupabaseUrl">Supabase Project URL</label>
+            <input id="cfgSupabaseUrl" class="input input--sm" type="url" placeholder="https://xxxx.supabase.co" />
+          </div>
+          <div class="field">
+            <label for="cfgSupabaseKey">Supabase Anon Key</label>
+            <input id="cfgSupabaseKey" class="input input--sm" type="password" placeholder="eyJhbGciOi..." />
+          </div>
+          <div class="field">
+            <label for="cfgYoutubeKey">YouTube Data API v3 Key (опционально для автоподбора)</label>
+            <input id="cfgYoutubeKey" class="input input--sm" type="password" placeholder="AIzaSy..." />
+          </div>
+          <button class="btn btn--ghost btn--sm" type="submit">Сохранить настройки</button>
+        </form>
+      </details>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
