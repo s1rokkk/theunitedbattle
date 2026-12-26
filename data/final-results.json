@@ -1,0 +1,758 @@
+{
+  "1": [
+    {
+      "place": 1,
+      "country": "Liechtenstein",
+      "points": 150
+    },
+    {
+      "place": 2,
+      "country": "Latvia",
+      "points": 145
+    },
+    {
+      "place": 3,
+      "country": "Lithuania",
+      "points": 144
+    },
+    {
+      "place": 4,
+      "country": "Croatia",
+      "points": 140
+    },
+    {
+      "place": 5,
+      "country": "Montenegro",
+      "points": 126
+    },
+    {
+      "place": 6,
+      "country": "Moldova",
+      "points": 108
+    },
+    {
+      "place": 7,
+      "country": "Luxembourg",
+      "points": 100
+    },
+    {
+      "place": 8,
+      "country": "Serbia",
+      "points": 92
+    },
+    {
+      "place": 9,
+      "country": "France",
+      "points": 88
+    },
+    {
+      "place": 10,
+      "country": "Finland",
+      "points": 81
+    },
+    {
+      "place": 11,
+      "country": "Austria",
+      "points": 50
+    }
+  ],
+  "2": [
+    {
+      "place": 1,
+      "country": "Moldova",
+      "points": 195
+    },
+    {
+      "place": 2,
+      "country": "Russia",
+      "points": 182
+    },
+    {
+      "place": 3,
+      "country": "Lithuania",
+      "points": 176
+    },
+    {
+      "place": 4,
+      "country": "Latvia",
+      "points": 168
+    },
+    {
+      "place": 5,
+      "country": "Germany",
+      "points": 160
+    },
+    {
+      "place": 6,
+      "country": "Kazakhstan",
+      "points": 148
+    },
+    {
+      "place": 7,
+      "country": "Luxembourg",
+      "points": 140
+    },
+    {
+      "place": 8,
+      "country": "Spain",
+      "points": 132
+    },
+    {
+      "place": 9,
+      "country": "Liechtenstein",
+      "points": 124
+    },
+    {
+      "place": 10,
+      "country": "Ukraine",
+      "points": 116
+    },
+    {
+      "place": 11,
+      "country": "Italy",
+      "points": 108
+    },
+    {
+      "place": 12,
+      "country": "France",
+      "points": 98
+    },
+    {
+      "place": 13,
+      "country": "Finland",
+      "points": 86
+    },
+    {
+      "place": 14,
+      "country": "Serbia",
+      "points": 74
+    },
+    {
+      "place": 15,
+      "country": "Andorra",
+      "points": 62
+    },
+    {
+      "place": 16,
+      "country": "Montenegro",
+      "points": 48
+    }
+  ],
+  "3": [
+    {
+      "place": 1,
+      "country": "Latvia",
+      "points": 243
+    },
+    {
+      "place": 2,
+      "country": "Italy",
+      "points": 233
+    },
+    {
+      "place": 3,
+      "country": "Russia",
+      "points": 211
+    },
+    {
+      "place": 4,
+      "country": "Slovenia",
+      "points": 175
+    },
+    {
+      "place": 5,
+      "country": "Kazakhstan",
+      "points": 155
+    },
+    {
+      "place": 6,
+      "country": "Poland",
+      "points": 144
+    },
+    {
+      "place": 7,
+      "country": "Belgium",
+      "points": 138
+    },
+    {
+      "place": 8,
+      "country": "Finland",
+      "points": 134
+    },
+    {
+      "place": 9,
+      "country": "Germany",
+      "points": 128
+    },
+    {
+      "place": 10,
+      "country": "France",
+      "points": 119
+    },
+    {
+      "place": 11,
+      "country": "Andorra",
+      "points": 109
+    },
+    {
+      "place": 12,
+      "country": "Serbia",
+      "points": 103
+    },
+    {
+      "place": 13,
+      "country": "Moldova",
+      "points": 95
+    },
+    {
+      "place": 14,
+      "country": "Greece",
+      "points": 75
+    },
+    {
+      "place": 15,
+      "country": "Lithuania",
+      "points": 58
+    }
+  ],
+  "4": [
+    {
+      "place": 1,
+      "country": "Finland",
+      "points": 288
+    },
+    {
+      "place": 2,
+      "country": "Italy",
+      "points": 259
+    },
+    {
+      "place": 3,
+      "country": "Switzerland",
+      "points": 254
+    },
+    {
+      "place": 4,
+      "country": "Serbia",
+      "points": 249
+    },
+    {
+      "place": 5,
+      "country": "Belgium",
+      "points": 242
+    },
+    {
+      "place": 6,
+      "country": "Moldova",
+      "points": 159
+    },
+    {
+      "place": 7,
+      "country": "Israel",
+      "points": 150
+    },
+    {
+      "place": 8,
+      "country": "Kazakhstan",
+      "points": 133
+    },
+    {
+      "place": 9,
+      "country": "Belarus",
+      "points": 137
+    },
+    {
+      "place": 10,
+      "country": "Lithuania",
+      "points": 133
+    },
+    {
+      "place": 11,
+      "country": "United States",
+      "points": 113
+    },
+    {
+      "place": 12,
+      "country": "Sweden",
+      "points": 97
+    },
+    {
+      "place": 13,
+      "country": "Germany",
+      "points": 85
+    },
+    {
+      "place": 14,
+      "country": "Slovenia",
+      "points": 85
+    },
+    {
+      "place": 15,
+      "country": "Latvia",
+      "points": 65
+    },
+    {
+      "place": 16,
+      "country": "Estonia",
+      "points": 48
+    }
+  ],
+  "5": [
+    {
+      "place": 1,
+      "country": "Russia",
+      "points": 374
+    },
+    {
+      "place": 2,
+      "country": "Germany",
+      "points": 373
+    },
+    {
+      "place": 3,
+      "country": "Luxembourg",
+      "points": 339
+    },
+    {
+      "place": 4,
+      "country": "Slovenia",
+      "points": 337
+    },
+    {
+      "place": 5,
+      "country": "Latvia",
+      "points": 330
+    },
+    {
+      "place": 6,
+      "country": "Ukraine",
+      "points": 253
+    },
+    {
+      "place": 7,
+      "country": "Belarus",
+      "points": 237
+    },
+    {
+      "place": 8,
+      "country": "Lithuania",
+      "points": 232
+    },
+    {
+      "place": 9,
+      "country": "Liechtenstein",
+      "points": 191
+    },
+    {
+      "place": 10,
+      "country": "United States",
+      "points": 188
+    },
+    {
+      "place": 11,
+      "country": "Denmark",
+      "points": 151
+    },
+    {
+      "place": 12,
+      "country": "Austria",
+      "points": 142
+    },
+    {
+      "place": 13,
+      "country": "Finland",
+      "points": 137
+    },
+    {
+      "place": 14,
+      "country": "Moldova",
+      "points": 115
+    },
+    {
+      "place": 15,
+      "country": "Poland",
+      "points": 110
+    },
+    {
+      "place": 16,
+      "country": "North Macedonia",
+      "points": 108
+    },
+    {
+      "place": 17,
+      "country": "France",
+      "points": 101
+    },
+    {
+      "place": 18,
+      "country": "Italy",
+      "points": 86
+    },
+    {
+      "place": 19,
+      "country": "Ireland",
+      "points": 71
+    },
+    {
+      "place": 20,
+      "country": "Serbia",
+      "points": 66
+    },
+    {
+      "place": 21,
+      "country": "Andorra",
+      "points": 64
+    },
+    {
+      "place": 22,
+      "country": "Bulgaria",
+      "points": 18
+    }
+  ],
+  "6": [
+    {
+      "place": 1,
+      "country": "Germany",
+      "points": 363
+    },
+    {
+      "place": 2,
+      "country": "Switzerland",
+      "points": 346
+    },
+    {
+      "place": 3,
+      "country": "Sweden",
+      "points": 323
+    },
+    {
+      "place": 4,
+      "country": "Denmark",
+      "points": 249
+    },
+    {
+      "place": 5,
+      "country": "Georgia",
+      "points": 217
+    },
+    {
+      "place": 6,
+      "country": "Latvia",
+      "points": 205
+    },
+    {
+      "place": 7,
+      "country": "Lithuania",
+      "points": 199
+    },
+    {
+      "place": 8,
+      "country": "Belgium",
+      "points": 197
+    },
+    {
+      "place": 9,
+      "country": "Ukraine",
+      "points": 186
+    },
+    {
+      "place": 10,
+      "country": "Estonia",
+      "points": 186
+    },
+    {
+      "place": 11,
+      "country": "Ireland",
+      "points": 183
+    },
+    {
+      "place": 12,
+      "country": "Serbia",
+      "points": 178
+    },
+    {
+      "place": 13,
+      "country": "Australia",
+      "points": 169
+    },
+    {
+      "place": 14,
+      "country": "France",
+      "points": 159
+    },
+    {
+      "place": 15,
+      "country": "Israel",
+      "points": 147
+    },
+    {
+      "place": 16,
+      "country": "Moldova",
+      "points": 121
+    },
+    {
+      "place": 17,
+      "country": "Kazakhstan",
+      "points": 106
+    },
+    {
+      "place": 18,
+      "country": "Italy",
+      "points": 104
+    },
+    {
+      "place": 19,
+      "country": "Russia",
+      "points": 97
+    },
+    {
+      "place": 20,
+      "country": "Croatia",
+      "points": 94
+    },
+    {
+      "place": 21,
+      "country": "Brazil",
+      "points": 75
+    },
+    {
+      "place": 22,
+      "country": "Finland",
+      "points": 44
+    }
+  ],
+  "7": [
+    {
+      "place": 1,
+      "country": "Lithuania",
+      "points": 489
+    },
+    {
+      "place": 2,
+      "country": "Switzerland",
+      "points": 393
+    },
+    {
+      "place": 3,
+      "country": "Estonia",
+      "points": 318
+    },
+    {
+      "place": 4,
+      "country": "Ukraine",
+      "points": 268
+    },
+    {
+      "place": 5,
+      "country": "Belgium",
+      "points": 252
+    },
+    {
+      "place": 6,
+      "country": "Serbia",
+      "points": 227
+    },
+    {
+      "place": 7,
+      "country": "Liechtenstein",
+      "points": 212
+    },
+    {
+      "place": 8,
+      "country": "Finland",
+      "points": 201
+    },
+    {
+      "place": 9,
+      "country": "Germany",
+      "points": 189
+    },
+    {
+      "place": 10,
+      "country": "Monaco",
+      "points": 181
+    },
+    {
+      "place": 11,
+      "country": "Austria",
+      "points": 167
+    },
+    {
+      "place": 12,
+      "country": "Bosnia & Herzegovina",
+      "points": 165
+    },
+    {
+      "place": 13,
+      "country": "Andorra",
+      "points": 139
+    },
+    {
+      "place": 14,
+      "country": "Azerbaijan",
+      "points": 138
+    },
+    {
+      "place": 15,
+      "country": "France",
+      "points": 133
+    },
+    {
+      "place": 16,
+      "country": "Canada",
+      "points": 123
+    },
+    {
+      "place": 17,
+      "country": "Portugal",
+      "points": 123
+    },
+    {
+      "place": 18,
+      "country": "Turkiye",
+      "points": 107
+    },
+    {
+      "place": 19,
+      "country": "Greece",
+      "points": 75
+    },
+    {
+      "place": 20,
+      "country": "Moldova",
+      "points": 71
+    },
+    {
+      "place": 21,
+      "country": "North Macedonia",
+      "points": 41
+    }
+  ],
+  "8": [
+    {
+      "place": 1,
+      "country": "France",
+      "points": 368
+    },
+    {
+      "place": 2,
+      "country": "Bulgaria",
+      "points": 348
+    },
+    {
+      "place": 3,
+      "country": "Estonia",
+      "points": 320
+    },
+    {
+      "place": 4,
+      "country": "Serbia",
+      "points": 287
+    },
+    {
+      "place": 5,
+      "country": "Austria",
+      "points": 273
+    },
+    {
+      "place": 6,
+      "country": "Ukraine",
+      "points": 269
+    },
+    {
+      "place": 7,
+      "country": "Denmark",
+      "points": 230
+    },
+    {
+      "place": 8,
+      "country": "Georgia",
+      "points": 214
+    },
+    {
+      "place": 9,
+      "country": "Belarus",
+      "points": 177
+    },
+    {
+      "place": 10,
+      "country": "Sweden",
+      "points": 174
+    },
+    {
+      "place": 11,
+      "country": "Lithuania",
+      "points": 168
+    },
+    {
+      "place": 12,
+      "country": "Portugal",
+      "points": 167
+    },
+    {
+      "place": 13,
+      "country": "United States",
+      "points": 158
+    },
+    {
+      "place": 14,
+      "country": "Latvia",
+      "points": 148
+    },
+    {
+      "place": 15,
+      "country": "Hungary",
+      "points": 134
+    },
+    {
+      "place": 16,
+      "country": "Norway",
+      "points": 127
+    },
+    {
+      "place": 17,
+      "country": "San Marino",
+      "points": 107
+    },
+    {
+      "place": 18,
+      "country": "Andorra",
+      "points": 101
+    },
+    {
+      "place": 19,
+      "country": "United Kingdom",
+      "points": 94
+    },
+    {
+      "place": 20,
+      "country": "Ireland",
+      "points": 86
+    },
+    {
+      "place": 21,
+      "country": "Republic of Korea",
+      "points": 82
+    },
+    {
+      "place": 22,
+      "country": "Croatia",
+      "points": 55
+    },
+    {
+      "place": 23,
+      "country": "Moldova",
+      "points": 48
+    },
+    {
+      "place": 24,
+      "country": "Germany",
+      "points": 24
+    },
+    {
+      "place": 25,
+      "country": "Finland",
+      "points": 17
+    }
+  ]
+}

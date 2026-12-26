@@ -1,32 +1,21 @@
-// Настройки подключения Supabase и YouTube Data API v3.
-// Можно указать ключи прямо здесь перед публикацией на GitHub Pages
-// или ввести их прямо в приложении в разделе «Аккаунт Supabase -> Настройка ключей».
+// ============================================================
+// UNITED BATTLE — CONFIGURATION
+// ============================================================
+// 1. Supabase (Login/Password + Cloud Save)
+//    Create a free project at https://supabase.com
+//    Run supabase/schema.sql in Supabase SQL Editor, then paste keys below.
+//
+// 2. YouTube Data API v3 (Auto-fetch video clips & thumbnails by Song + Artist)
+//    Get a free key at https://console.cloud.google.com/apis/library/youtube.googleapis.com
+//    You can also paste the key directly inside the game's Settings modal!
+// ============================================================
 
-export const DEFAULT_CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
-  YOUTUBE_API_KEY: '',
+export const APP_CONFIG = {
+  SUPABASE_URL: "",          // e.g. "https://xyzcompany.supabase.co"
+  SUPABASE_ANON_KEY: "",     // e.g. "eyJhbGciOiJIUzI1NiIsInR5cCI6..."
+  YOUTUBE_API_KEY: "",       // e.g. "AIzaSy..."
+  CURRENCY_NAME: "United Coins",
+  CURRENCY_SYMBOL: "UC",
+  STARTING_COINS: 1200,
+  DAILY_BONUS: 500
 };
-
-const STORAGE_KEY = 'united_battle_runtime_config_v1';
-
-export function getConfig() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return { ...DEFAULT_CONFIG };
-    const parsed = JSON.parse(raw);
-    return {
-      SUPABASE_URL: (parsed.SUPABASE_URL || DEFAULT_CONFIG.SUPABASE_URL || '').trim(),
-      SUPABASE_ANON_KEY: (parsed.SUPABASE_ANON_KEY || DEFAULT_CONFIG.SUPABASE_ANON_KEY || '').trim(),
-      YOUTUBE_API_KEY: (parsed.YOUTUBE_API_KEY || DEFAULT_CONFIG.YOUTUBE_API_KEY || '').trim(),
-    };
-  } catch {
-    return { ...DEFAULT_CONFIG };
-  }
-}
-
-export function saveConfig(partial) {
-  const next = { ...getConfig(), ...partial };
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-  return next;
-}
